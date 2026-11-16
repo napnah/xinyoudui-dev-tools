@@ -1,0 +1,4 @@
+interface:
+  display_name: "信息学竞赛题面写作"
+  short_description: "按仓库规范编写严谨的中文 OI Markdown 题面"
+  default_prompt: "Use $oi-problem-statement to draft a complete Chinese OI problem statement in Markdown."

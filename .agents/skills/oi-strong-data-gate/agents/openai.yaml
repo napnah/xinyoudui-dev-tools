@@ -1,0 +1,4 @@
+interface:
+  display_name: "OI 强数据门禁"
+  short_description: "构造强数据并实测部分分、弱输入和弱输出"
+  default_prompt: "Use $oi-strong-data-gate to generate and audit strong formal test data."

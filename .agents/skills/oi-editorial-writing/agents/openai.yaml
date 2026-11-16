@@ -1,0 +1,4 @@
+interface:
+  display_name: "OI 分档题解写作"
+  short_description: "按部分分到满分算法编写证明完整的题解"
+  default_prompt: "Use $oi-editorial-writing to write a subtask-oriented OI editorial with proofs."

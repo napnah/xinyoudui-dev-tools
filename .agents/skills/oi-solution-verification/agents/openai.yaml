@@ -1,0 +1,4 @@
+interface:
+  display_name: "OI 程序与对拍"
+  short_description: "实现满分及部分分程序并完成独立差分验证"
+  default_prompt: "Use $oi-solution-verification to implement and verify all solution programs for this problem."

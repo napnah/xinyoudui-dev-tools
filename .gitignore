@@ -1,0 +1,12 @@
+/*
+!/.gitignore
+!/AGENTS.md
+!/.agents/
+/.agents/*
+!/.agents/skills/
+!/doc/
+
+# 本地缓存与临时文件
+**/__pycache__/
+*.py[cod]
+~$*
