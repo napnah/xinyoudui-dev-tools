@@ -1,0 +1,237 @@
+{
+  "date": "2026-12-10",
+  "group": 80,
+  "T1": {
+    "problem": 4546,
+    "time_limit_ms": 1000,
+    "std": [
+      416942,
+      416969,
+      416970
+    ],
+    "std_scores": [
+      100,
+      100,
+      100
+    ],
+    "round1_aggregate_ms": 217,
+    "round2_point_ms": [
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      2,
+      0,
+      20,
+      21,
+      20,
+      18,
+      1,
+      0,
+      1,
+      2,
+      29,
+      26,
+      32,
+      31
+    ],
+    "round3_point_ms": [
+      1,
+      2,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      22,
+      20,
+      19,
+      22,
+      0,
+      2,
+      1,
+      1,
+      28,
+      34,
+      30,
+      34
+    ],
+    "wrong_skip_zero": {
+      "id": 416943,
+      "score": 0
+    },
+    "grid": {
+      "id": 416944,
+      "score": 40,
+      "accepted": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "TLE": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "MLE": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    },
+    "timestamp": {
+      "id": 416967,
+      "score": 60
+    },
+    "hybrid": {
+      "id": 416968,
+      "score": 80
+    },
+    "samples": {
+      "id": 416971,
+      "score": 100,
+      "positions": [
+        17,
+        18,
+        19,
+        20
+      ],
+      "point_ms": [
+        1,
+        1,
+        1,
+        15
+      ]
+    },
+    "restored": {
+      "id": 416975,
+      "score": 100,
+      "point_ms": [
+        1,
+        0,
+        2,
+        1,
+        1,
+        2,
+        2,
+        1,
+        20,
+        21,
+        21,
+        23,
+        2,
+        1,
+        1,
+        2,
+        33,
+        30,
+        28,
+        32
+      ],
+      "aggregate_ms": 224,
+      "peak_kb": 6984
+    },
+    "three_complete_timing_runs": [
+      416969,
+      416970,
+      416975
+    ],
+    "max_point_ms_three_runs": 34
+  },
+  "T3": {
+    "problem": 4548,
+    "time_limit_ms": 3000,
+    "std": [
+      416945,
+      416947,
+      416948
+    ],
+    "std_scores": [
+      100,
+      100,
+      100
+    ],
+    "max_point_ms": 499,
+    "independent": {
+      "id": 416950,
+      "score": 100
+    },
+    "wrong_min_c": {
+      "id": 416946,
+      "score": 20
+    },
+    "heap_special": {
+      "id": 416952,
+      "score": 80,
+      "accepted": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "TLE": [
+        17,
+        18,
+        19,
+        20
+      ]
+    },
+    "samples": {
+      "id": 416958,
+      "score": 100
+    },
+    "restored": {
+      "id": 416965,
+      "score": 100,
+      "points_15_20_ms": [
+        289,
+        275,
+        232,
+        227,
+        208,
+        218
+      ]
+    }
+  },
+  "T4": {
+    "problem": 4549,
+    "range": [
+      300,
+      2000,
+      30000,
+      300000
+    ],
+    "time_limit_ms": 8000,
+    "data_unchanged": true,
+    "lookup_score_from_report": 100,
+    "scan_score_from_report": 45
+  },
+  "all_attachments_persisted": true,
+  "all_reference_codes_persisted": true
+}

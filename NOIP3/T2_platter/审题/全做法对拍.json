@@ -1,0 +1,13 @@
+{
+  "seed": 20261213,
+  "cases": 150,
+  "programs": [
+    "platter",
+    "platter_window",
+    "platter_split",
+    "platter_enum",
+    "platter_reference",
+    "platter_count"
+  ],
+  "result": "passed"
+}

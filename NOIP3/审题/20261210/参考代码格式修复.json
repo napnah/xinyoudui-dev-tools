@@ -1,0 +1,26 @@
+{
+  "lantern": {
+    "lines": 43,
+    "sha256": "60ee64aaa180660dc455f36c2d7bf5ad2fbb5be6b9bb03e20c43d92fc548eb15",
+    "platform_saved_and_reopened": true,
+    "change": "仅空白字符；线上保留原头文件与题解正文"
+  },
+  "platter": {
+    "lines": 40,
+    "sha256": "d4c2a8407bf96eda5ff7a2b92af07a9112bac6f24cfd70c7950ac7938803b323",
+    "platform_saved_and_reopened": true,
+    "change": "仅空白字符；线上保留原头文件与题解正文"
+  },
+  "relief": {
+    "lines": 72,
+    "sha256": "978975d8ce3e56a72da902743f801339a9d717d58ba876eed81acac8242ba2e6",
+    "platform_saved_and_reopened": true,
+    "change": "仅空白字符；线上保留原头文件与题解正文"
+  },
+  "blocks": {
+    "lines": 115,
+    "sha256": "3e52ed0fd8d82e721f70e4f2387d9bc65fe8c44f5c530dcd981b8f56ad7e4ebc",
+    "platform_saved_and_reopened": true,
+    "change": "仅空白字符；线上保留原头文件与题解正文"
+  }
+}

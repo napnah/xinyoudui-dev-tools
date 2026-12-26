@@ -1,0 +1,2 @@
+lantern 300 differential cases passed
+lantern {'max_seconds': 0.41236391600000033, 'limit': 1, 'count': 24}

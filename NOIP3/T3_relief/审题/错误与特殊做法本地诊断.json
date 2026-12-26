@@ -1,0 +1,24 @@
+{
+  "relief_special": {
+    "passed": [
+      15,
+      16
+    ],
+    "score": 10
+  },
+  "relief_wrong_a": {
+    "passed": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12,
+      14,
+      15,
+      16
+    ],
+    "score": 50
+  }
+}

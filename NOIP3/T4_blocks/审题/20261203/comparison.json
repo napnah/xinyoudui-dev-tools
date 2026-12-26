@@ -1,0 +1,163 @@
+[
+  {
+    "file": "1.in",
+    "exit": 0,
+    "mismatch": null,
+    "expected": null,
+    "got": null
+  },
+  {
+    "file": "10.in",
+    "exit": 0,
+    "mismatch": null,
+    "expected": null,
+    "got": null
+  },
+  {
+    "file": "11.in",
+    "exit": 0,
+    "mismatch": null,
+    "expected": null,
+    "got": null
+  },
+  {
+    "file": "12.in",
+    "exit": 0,
+    "mismatch": 1,
+    "expected": "1156207332",
+    "got": "656207334"
+  },
+  {
+    "file": "13.in",
+    "exit": 0,
+    "mismatch": null,
+    "expected": null,
+    "got": null
+  },
+  {
+    "file": "14.in",
+    "exit": 0,
+    "mismatch": 1,
+    "expected": "1129688762",
+    "got": "1123757142"
+  },
+  {
+    "file": "15.in",
+    "exit": 0,
+    "mismatch": null,
+    "expected": null,
+    "got": null
+  },
+  {
+    "file": "16.in",
+    "exit": 0,
+    "mismatch": 1,
+    "expected": "1449279038",
+    "got": "949279038"
+  },
+  {
+    "file": "17.in",
+    "exit": 0,
+    "mismatch": null,
+    "expected": null,
+    "got": null
+  },
+  {
+    "file": "18.in",
+    "exit": 0,
+    "mismatch": 6724,
+    "expected": "1073743512",
+    "got": "1073743288"
+  },
+  {
+    "file": "19.in",
+    "exit": 0,
+    "mismatch": null,
+    "expected": null,
+    "got": null
+  },
+  {
+    "file": "2.in",
+    "exit": 0,
+    "mismatch": null,
+    "expected": null,
+    "got": null
+  },
+  {
+    "file": "20.in",
+    "exit": 0,
+    "mismatch": 2,
+    "expected": "1082490480",
+    "got": "1060826100"
+  },
+  {
+    "file": "3.in",
+    "exit": 0,
+    "mismatch": null,
+    "expected": null,
+    "got": null
+  },
+  {
+    "file": "4.in",
+    "exit": 0,
+    "mismatch": 1,
+    "expected": "1289410624",
+    "got": "789410626"
+  },
+  {
+    "file": "5.in",
+    "exit": 0,
+    "mismatch": null,
+    "expected": null,
+    "got": null
+  },
+  {
+    "file": "6.in",
+    "exit": 0,
+    "mismatch": null,
+    "expected": null,
+    "got": null
+  },
+  {
+    "file": "7.in",
+    "exit": 0,
+    "mismatch": null,
+    "expected": null,
+    "got": null
+  },
+  {
+    "file": "8.in",
+    "exit": 0,
+    "mismatch": 1,
+    "expected": "1106010717",
+    "got": "606010720"
+  },
+  {
+    "file": "9.in",
+    "exit": 0,
+    "mismatch": null,
+    "expected": null,
+    "got": null
+  },
+  {
+    "file": "sample1.in",
+    "exit": 0,
+    "mismatch": null,
+    "expected": null,
+    "got": null
+  },
+  {
+    "file": "sample2.in",
+    "exit": 0,
+    "mismatch": null,
+    "expected": null,
+    "got": null
+  },
+  {
+    "file": "sample3.in",
+    "exit": 0,
+    "mismatch": 2,
+    "expected": "1094475340",
+    "got": "1076805914"
+  }
+]

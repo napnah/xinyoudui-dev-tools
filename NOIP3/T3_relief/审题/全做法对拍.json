@@ -1,0 +1,13 @@
+{
+  "seed": 20261214,
+  "cases": 150,
+  "programs": [
+    "relief_divide",
+    "relief",
+    "relief_heap",
+    "relief_kruskal",
+    "relief_subset",
+    "relief_scan"
+  ],
+  "result": "passed"
+}

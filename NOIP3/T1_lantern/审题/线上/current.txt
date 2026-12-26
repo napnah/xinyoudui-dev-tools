@@ -1,0 +1,107 @@
+- menu:
+  - menuitem "首页":
+    - link "首页":
+      - /url: https://www.xinyoudui.com/
+  - menuitem "我的班级":
+    - link "我的班级":
+      - /url: https://www.xinyoudui.com/courses
+  - menuitem "课程介绍":
+    - link "课程介绍":
+      - /url: https://www.xinyoudui.com/introduction
+  - link:
+    - /url: /turing-cup
+    - text: 图灵杯
+  - link:
+    - /url: /zlb
+    - text: 第八届智灵班
+  - link:
+    - /url: https://tiku.xinyoudui.com
+    - text: 题库
+  - link:
+    - /url: /contest-list
+    - text: 竞赛
+  - link:
+    - /url: /certificate
+    - text: 个人证书查询
+  - menuitem "ellipsis":
+    - img "ellipsis":
+- link "竞赛系统 Q&A":
+  - /url: /help
+- button "EN":
+  - generic: EN
+- generic: 潘
+- generic: nap
+- navigation:
+  - list:
+    - listitem: 我的出题组
+    - listitem: /
+    - listitem: 信友队提高套题出题组-C
+    - listitem: /
+    - text: 灯光表演
+    - img "down":
+- button "compass 操作指导":
+  - img "compass":
+  - generic: 操作指导
+- generic: 题目可用性：
+- img "exclamation-circle":
+- generic: 存在警告
+- button "验证题目可用性":
+  - generic: 验证题目可用性
+- button "Polygon覆盖":
+  - generic: Polygon覆盖
+- button "评分及详情":
+  - generic: 评分及详情
+- button "预览题目":
+  - generic: 预览题目
+- tablist:
+  - tab "unordered-list 基础属性":
+    - img "unordered-list":
+    - generic: 基础属性
+  - tab "edit 题目描述":
+    - img "edit":
+    - generic: 题目描述
+  - tab "code 题面样例":
+    - img "code":
+    - generic: 题面样例
+  - tab "bulb 题解":
+    - img "bulb":
+    - generic: 题解
+  - tab "radar-chart 数据配置":
+    - img "radar-chart":
+    - generic: 数据配置
+  - tab "retweet 验题" [selected]:
+    - img "retweet":
+    - generic: 验题
+  - tab "ordered-list 提交列表":
+    - img "ordered-list":
+    - generic: 提交列表
+- tabpanel "retweet 验题":
+  - img "right-square":
+  - text: 验题
+  - combobox
+  - generic "C++11"
+  - img "upload":
+  - generic: "1"
+  - generic: "2"
+  - generic: "3"
+  - generic: "4"
+  - generic: "5"
+  - textbox [active]:
+    - generic: "#include <iostream>"
+    - generic: "#include <vector>"
+    - generic: using namespace std;
+    - generic: "int main(){ios::sync_with_stdio(false);cin.tie(nullptr);int n,m,k;cin>>n>>m>>k;vector<int>rt(n+1,-1),rc(n+1),ct(m+1,-1),cc(m+1),t(k),a(k),c(k);for(int i=0;i<k;i++){cin>>t[i]>>a[i]>>c[i];if(t[i]==1)rt[a[i]]=i,rc[a[i]]=c[i];else ct[a[i]]=i,cc[a[i]]=c[i];}vector<long long>ans(200001);if(1LL*n*m<=1LL*k*k){for(int i=1;i<=n;i++)for(int j=1;j<=m;j++)ans[rt[i]>=ct[j]?rc[i]:cc[j]]++;}else{long long painted=0;for(int i=0;i<k;i++){if((t[i]==1?rt:ct)[a[i]]!=i)continue;long long len=t[i]==1?m:n;for(int j=i+1;j<k;j++)if(t[j]!=t[i]&&(t[j]==1?rt:ct)[a[j]]==j)--len;ans[c[i]]+=len;painted+=len;}ans[0]+=1LL*n*m-painted;}int z=0;for(auto x:ans)z+=x>0;cout<<z<<'\\n';for(int i=0;i<=200000;i++)if(ans[i])cout<<i<<' '<<ans[i]<<'\\n';}"
+  - generic: 最新状态：
+  - generic: Time Limit Exceeded
+  - code: "compiled successfully time: timeout, memory: 6940kb, score: 80, status: Time Limit Exceeded > test 1: time: 14ms, memory: 4820kb, points: 5, status: Accepted > test 2: time: 16ms, memory: 4880kb, points: 5, status: Accepted > test 3: time: 13ms, memory: 4904kb, points: 5, status: Accepted > test 4: time: 15ms, memory: 4492kb, points: 5, status: Accepted > test 5: time: 14ms, memory: 4488kb, points: 5, status: Accepted > test 6: time: 15ms, memory: 4408kb, points: 5, status: Accepted > test 7: time: 14ms, memory: 4876kb, points: 5, status: Accepted > test 8: time: 15ms, memory: 4928kb, points: 5, status: Accepted > test 9: time: 448ms, memory: 6852kb, points: 5, status: Accepted > test 10: time: 459ms, memory: 6812kb, points: 5, status: Accepted > test 11: time: 453ms, memory: 6860kb, points: 5, status: Accepted > test 12: time: 450ms, memory: 6940kb, points: 5, status: Accepted > test 13: time: 16ms, memory: 6204kb, points: 5, status: Accepted > test 14: time: 16ms, memory: 5996kb, points: 5, status: Accepted > test 15: time: 16ms, memory: 6148kb, points: 5, status: Accepted > test 16: time: 16ms, memory: 6048kb, points: 5, status: Accepted > test 17: time: -1ms, memory: -1kb, points: 0, status: Time Limit Exceeded > test 18: time: -1ms, memory: -1kb, points: 0, status: Time Limit Exceeded > test 19: time: -1ms, memory: -1kb, points: 0, status: Time Limit Exceeded > test 20: time: -1ms, memory: -1kb, points: 0, status: Time Limit Exceeded"
+  - button "提交代码":
+    - generic: 提交代码
+- link "关于我们":
+  - /url: https://www.xinyoudui.com/about-us
+- generic: 软件下载
+- link "联系我们":
+  - /url: https://www.xinyoudui.com/contact-us
+- generic: 信友队公众号
+- generic: 小助手微信
+- generic: 浙ICP备2020039208号-3
+- generic: 用户协议&隐私协议&未成年人保护协议

@@ -1,0 +1,11 @@
+#include <ctime>
+#include <iostream>
+#include <vector>
+#include <array>
+#include <algorithm>
+#include <numeric>
+#include <set>
+#include <cassert>
+#include <utility>
+using namespace std;using ll=long long;
+int main(){clock_t start=clock();while(double(clock()-start)/CLOCKS_PER_SEC<1.25){}ios::sync_with_stdio(false);cin.tie(nullptr);int n,k,p;if(!(cin>>n>>k>>p))return 0;vector<vector<int>>f(n);f[0]={1};for(int i=1;i<n;++i){f[i].resize(k*i*(i+1)/2+1);for(int s=0;s<(int)f[i].size();++s){ll v=s<(int)f[i-1].size()?f[i-1][s]:0;if(s>=i)v+=f[i][s-i];int t=s-(k+1)*i;if(t>=0&&t<(int)f[i-1].size())v-=f[i-1][t];v%=p;if(v<0)v+=p;f[i][s]=(int)v;}}for(int x=1;x<=n;++x){ll z=0;for(int s=0;s<(int)min(f[x-1].size(),f[n-x].size());++s)z=(z+(ll)f[x-1][s]*f[n-x][s])%p;cout<<(z*(k+1)+p-1)%p<<(x==n?'\n':' ');}}

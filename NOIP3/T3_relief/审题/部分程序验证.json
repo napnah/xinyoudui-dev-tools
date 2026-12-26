@@ -1,0 +1,9 @@
+{
+  "seed": 20261206,
+  "cases": 300,
+  "programs": [
+    "relief",
+    "relief_heap"
+  ],
+  "result": "passed"
+}

@@ -1,0 +1,485 @@
+{
+  "lantern": [
+    {
+      "input": "1.in",
+      "passed": true,
+      "seconds": 0.514806208
+    },
+    {
+      "input": "10.in",
+      "passed": true,
+      "seconds": 0.35047416600000014
+    },
+    {
+      "input": "11.in",
+      "passed": true,
+      "seconds": 0.3381886249999999
+    },
+    {
+      "input": "12.in",
+      "passed": true,
+      "seconds": 0.3426825
+    },
+    {
+      "input": "13.in",
+      "passed": true,
+      "seconds": 0.01522866700000014
+    },
+    {
+      "input": "14.in",
+      "passed": true,
+      "seconds": 0.016107874999999883
+    },
+    {
+      "input": "15.in",
+      "passed": true,
+      "seconds": 0.015574125000000105
+    },
+    {
+      "input": "16.in",
+      "passed": true,
+      "seconds": 0.01610545799999974
+    },
+    {
+      "input": "17.in",
+      "passed": true,
+      "seconds": 0.4636349169999998
+    },
+    {
+      "input": "18.in",
+      "passed": true,
+      "seconds": 0.4128909580000002
+    },
+    {
+      "input": "19.in",
+      "passed": true,
+      "seconds": 0.4097277079999997
+    },
+    {
+      "input": "2.in",
+      "passed": true,
+      "seconds": 0.017515083000000153
+    },
+    {
+      "input": "20.in",
+      "passed": true,
+      "seconds": 0.4169936660000002
+    },
+    {
+      "input": "3.in",
+      "passed": true,
+      "seconds": 0.01596454199999986
+    },
+    {
+      "input": "4.in",
+      "passed": true,
+      "seconds": 0.014039499999999983
+    },
+    {
+      "input": "5.in",
+      "passed": true,
+      "seconds": 0.019783207999999775
+    },
+    {
+      "input": "6.in",
+      "passed": true,
+      "seconds": 0.01454037500000016
+    },
+    {
+      "input": "7.in",
+      "passed": true,
+      "seconds": 0.01470129199999981
+    },
+    {
+      "input": "8.in",
+      "passed": true,
+      "seconds": 0.017118625000000165
+    },
+    {
+      "input": "9.in",
+      "passed": true,
+      "seconds": 0.3430517499999999
+    },
+    {
+      "input": "sample1.in",
+      "passed": true,
+      "seconds": 0.005965583000000052
+    },
+    {
+      "input": "sample2.in",
+      "passed": true,
+      "seconds": 0.005547208000000303
+    },
+    {
+      "input": "sample3.in",
+      "passed": true,
+      "seconds": 0.003503000000000256
+    },
+    {
+      "input": "sample4.in",
+      "passed": true,
+      "seconds": 0.01777837499999979
+    }
+  ],
+  "platter": [
+    {
+      "input": "1.in",
+      "passed": true,
+      "seconds": 0.2991766250000003
+    },
+    {
+      "input": "10.in",
+      "passed": true,
+      "seconds": 0.005424375000000481
+    },
+    {
+      "input": "11.in",
+      "passed": true,
+      "seconds": 0.008180582999999686
+    },
+    {
+      "input": "12.in",
+      "passed": true,
+      "seconds": 0.005613208999999841
+    },
+    {
+      "input": "13.in",
+      "passed": true,
+      "seconds": 0.010547666999999983
+    },
+    {
+      "input": "14.in",
+      "passed": true,
+      "seconds": 0.009747749999999833
+    },
+    {
+      "input": "15.in",
+      "passed": true,
+      "seconds": 0.011422084000000332
+    },
+    {
+      "input": "16.in",
+      "passed": true,
+      "seconds": 0.009411833999999786
+    },
+    {
+      "input": "17.in",
+      "passed": true,
+      "seconds": 0.04027400000000014
+    },
+    {
+      "input": "18.in",
+      "passed": true,
+      "seconds": 0.03966841699999968
+    },
+    {
+      "input": "19.in",
+      "passed": true,
+      "seconds": 0.03876524999999997
+    },
+    {
+      "input": "2.in",
+      "passed": true,
+      "seconds": 0.003505708000000496
+    },
+    {
+      "input": "20.in",
+      "passed": true,
+      "seconds": 0.037896208000000264
+    },
+    {
+      "input": "3.in",
+      "passed": true,
+      "seconds": 0.0056842500000007234
+    },
+    {
+      "input": "4.in",
+      "passed": true,
+      "seconds": 0.005133249999999201
+    },
+    {
+      "input": "5.in",
+      "passed": true,
+      "seconds": 0.003530167000000084
+    },
+    {
+      "input": "6.in",
+      "passed": true,
+      "seconds": 0.005162666000000371
+    },
+    {
+      "input": "7.in",
+      "passed": true,
+      "seconds": 0.0035327499999997514
+    },
+    {
+      "input": "8.in",
+      "passed": true,
+      "seconds": 0.0034611670000002093
+    },
+    {
+      "input": "9.in",
+      "passed": true,
+      "seconds": 0.003529458000000041
+    },
+    {
+      "input": "sample1.in",
+      "passed": true,
+      "seconds": 0.004079292000000123
+    },
+    {
+      "input": "sample2.in",
+      "passed": true,
+      "seconds": 0.004788584000000817
+    },
+    {
+      "input": "sample3.in",
+      "passed": true,
+      "seconds": 0.0033120840000000484
+    },
+    {
+      "input": "sample4.in",
+      "passed": true,
+      "seconds": 0.008092958999999844
+    }
+  ],
+  "relief": [
+    {
+      "input": "1.in",
+      "passed": true,
+      "seconds": 0.2864024580000004
+    },
+    {
+      "input": "10.in",
+      "passed": true,
+      "seconds": 0.024206624999999704
+    },
+    {
+      "input": "11.in",
+      "passed": true,
+      "seconds": 0.02269312499999998
+    },
+    {
+      "input": "12.in",
+      "passed": true,
+      "seconds": 0.019323875000000434
+    },
+    {
+      "input": "13.in",
+      "passed": true,
+      "seconds": 0.02012033300000038
+    },
+    {
+      "input": "14.in",
+      "passed": true,
+      "seconds": 0.018918707999999285
+    },
+    {
+      "input": "15.in",
+      "passed": true,
+      "seconds": 3.776881874999999
+    },
+    {
+      "input": "16.in",
+      "passed": true,
+      "seconds": 3.759912415999999
+    },
+    {
+      "input": "17.in",
+      "passed": true,
+      "seconds": 3.1936725829999997
+    },
+    {
+      "input": "18.in",
+      "passed": true,
+      "seconds": 3.186831125000001
+    },
+    {
+      "input": "19.in",
+      "passed": true,
+      "seconds": 2.774857875000002
+    },
+    {
+      "input": "2.in",
+      "passed": true,
+      "seconds": 0.0042828329999977655
+    },
+    {
+      "input": "20.in",
+      "passed": true,
+      "seconds": 3.2050540000000005
+    },
+    {
+      "input": "3.in",
+      "passed": true,
+      "seconds": 0.0041876670000000615
+    },
+    {
+      "input": "4.in",
+      "passed": true,
+      "seconds": 0.003718375000001828
+    },
+    {
+      "input": "5.in",
+      "passed": true,
+      "seconds": 0.006091749999999507
+    },
+    {
+      "input": "6.in",
+      "passed": true,
+      "seconds": 0.00462329099999792
+    },
+    {
+      "input": "7.in",
+      "passed": true,
+      "seconds": 0.00458204199999912
+    },
+    {
+      "input": "8.in",
+      "passed": true,
+      "seconds": 0.004475541000001471
+    },
+    {
+      "input": "9.in",
+      "passed": true,
+      "seconds": 0.01803004200000302
+    },
+    {
+      "input": "sample1.in",
+      "passed": true,
+      "seconds": 0.004756792000002008
+    },
+    {
+      "input": "sample2.in",
+      "passed": true,
+      "seconds": 0.003156209000000132
+    },
+    {
+      "input": "sample3.in",
+      "passed": true,
+      "seconds": 0.004619457999996968
+    },
+    {
+      "input": "sample4.in",
+      "passed": true,
+      "seconds": 0.017557916000001228
+    }
+  ],
+  "blocks": [
+    {
+      "input": "1.in",
+      "passed": true,
+      "seconds": 0.29330562499999857
+    },
+    {
+      "input": "10.in",
+      "passed": true,
+      "seconds": 0.15643833300000054
+    },
+    {
+      "input": "11.in",
+      "passed": true,
+      "seconds": 0.14432970800000078
+    },
+    {
+      "input": "12.in",
+      "passed": true,
+      "seconds": 0.1291419999999981
+    },
+    {
+      "input": "13.in",
+      "passed": true,
+      "seconds": 0.14816950000000162
+    },
+    {
+      "input": "14.in",
+      "passed": true,
+      "seconds": 0.1580507919999974
+    },
+    {
+      "input": "15.in",
+      "passed": true,
+      "seconds": 1.6236582919999982
+    },
+    {
+      "input": "16.in",
+      "passed": true,
+      "seconds": 1.3353278750000008
+    },
+    {
+      "input": "17.in",
+      "passed": true,
+      "seconds": 1.638615625
+    },
+    {
+      "input": "18.in",
+      "passed": true,
+      "seconds": 1.4559993749999975
+    },
+    {
+      "input": "19.in",
+      "passed": true,
+      "seconds": 1.5408501249999986
+    },
+    {
+      "input": "2.in",
+      "passed": true,
+      "seconds": 0.005005959000001781
+    },
+    {
+      "input": "20.in",
+      "passed": true,
+      "seconds": 1.5296838750000035
+    },
+    {
+      "input": "3.in",
+      "passed": true,
+      "seconds": 0.0049239999999954875
+    },
+    {
+      "input": "4.in",
+      "passed": true,
+      "seconds": 0.004457832999996469
+    },
+    {
+      "input": "5.in",
+      "passed": true,
+      "seconds": 0.015192249999998353
+    },
+    {
+      "input": "6.in",
+      "passed": true,
+      "seconds": 0.011419749999994622
+    },
+    {
+      "input": "7.in",
+      "passed": true,
+      "seconds": 0.01179929200000629
+    },
+    {
+      "input": "8.in",
+      "passed": true,
+      "seconds": 0.010997416999998677
+    },
+    {
+      "input": "9.in",
+      "passed": true,
+      "seconds": 0.15617379200000414
+    },
+    {
+      "input": "sample1.in",
+      "passed": true,
+      "seconds": 0.0036205000000038012
+    },
+    {
+      "input": "sample2.in",
+      "passed": true,
+      "seconds": 0.0033396669999987694
+    },
+    {
+      "input": "sample3.in",
+      "passed": true,
+      "seconds": 0.14409070800000023
+    }
+  ]
+}

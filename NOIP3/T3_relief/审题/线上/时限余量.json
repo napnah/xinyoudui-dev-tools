@@ -1,0 +1,12 @@
+{
+  "platform_limit_seconds": 3.0,
+  "standard_repeats": 3,
+  "max_case_ms": 501,
+  "ratio": 5.9880239520958085,
+  "passed": true,
+  "evidence": [
+    "std-final-1.txt",
+    "std-final-2.txt",
+    "std-final-3.txt"
+  ]
+}

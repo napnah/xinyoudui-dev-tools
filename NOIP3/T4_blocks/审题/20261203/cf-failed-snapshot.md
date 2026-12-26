@@ -1,0 +1,195 @@
+- text: 
+- link "Codeforces":
+  - /url: /
+  - img "Codeforces"
+- link "In English":
+  - /url: "?locale=en"
+  - img "In English"
+- link "По-русски":
+  - /url: "?locale=ru"
+  - img "По-русски"
+- link "NapNa":
+  - /url: /profile/NapNa
+- text: "|"
+- link "Logout":
+  - /url: /de6cccfb30a4526523d3a1819e3db542/logout
+- list:
+  - link "Home":
+    - /url: /
+  - link "Top":
+    - /url: /top
+  - link "Catalog":
+    - /url: /catalog
+  - link "Contests":
+    - /url: /contests
+  - link "Gym":
+    - /url: /gyms
+  - link "Problemset":
+    - /url: /problemset
+  - link "Groups":
+    - /url: /groups/my
+  - link "Rating":
+    - /url: /ratings
+  - link "Edu":
+    - /url: /edu/courses
+  - link "API":
+    - /url: /apiHelp
+  - link "Calendar":
+    - /url: /calendar
+  - link "Help":
+    - /url: /help
+- table:
+  - rowgroup:
+    - row "Hello 2025":
+      - columnheader "Hello 2025":
+        - link "Hello 2025":
+          - /url: /contest/2057
+    - row "Finished":
+      - cell "Finished"
+    - row "Practice":
+      - cell "Practice"
+    - row "Add to favourites":
+      - cell "Add to favourites":
+        - img "Add to favourites"
+- text: → Virtual participation
+- generic: 
+- text: → Clone Contest to Mashup
+- generic: 
+- paragraph: You can clone this contest to a mashup.
+- button "Clone Contest"
+- generic: → Contest materials
+- list:
+  - link "Announcement":
+    - /url: /blog/entry/138058
+  - link "Hello 2025 Editorial":
+    - /url: /blog/entry/138119
+- list:
+  - link "Problems":
+    - /url: /contest/2057
+  - link "Submit Code":
+    - /url: /contest/2057/submit
+  - link "My Submissions":
+    - /url: /contest/2057/my
+  - link "Status":
+    - /url: /contest/2057/status
+  - link "Hacks":
+    - /url: /contest/2057/hacks
+  - link "Room":
+    - /url: /contest/2057/room/0
+  - link "Standings":
+    - /url: /contest/2057/standings
+  - link "Custom Invocation":
+    - /url: /contest/2057/customtest
+- text: My Submissions
+- table:
+  - rowgroup:
+    - row "# When Who Problem Lang Verdict Time Memory":
+      - columnheader "#"
+      - columnheader "When"
+      - columnheader "Who"
+      - columnheader "Problem"
+      - columnheader "Lang"
+      - columnheader "Verdict"
+      - columnheader "Time"
+      - columnheader "Memory"
+    - row "400701334 Dec/03/2026 15:58UTC+8 NapNa F - Formation C++23 (GCC 14-64, msys2) Accepted 453 ms 4200 KB":
+      - cell "400701334":
+        - link "400701334":
+          - /url: /contest/2057/submission/400701334
+      - cell "Dec/03/2026 15:58UTC+8":
+        - text: Dec/03/2026 15:58
+        - superscript: UTC+8
+      - cell "NapNa":
+        - link "NapNa":
+          - /url: /profile/NapNa
+      - cell "F - Formation":
+        - link "F - Formation":
+          - /url: /contest/2057/problem/F
+      - cell "C++23 (GCC 14-64, msys2)"
+      - cell "Accepted"
+      - cell "453 ms"
+      - cell "4200 KB"
+    - row "400698444 Dec/03/2026 15:14UTC+8 NapNa F - Formation C++23 (GCC 14-64, msys2) Wrong answer on test 1 15 ms 0 KB":
+      - cell "400698444":
+        - link "400698444" [active]:
+          - /url: /contest/2057/submission/400698444
+      - cell "Dec/03/2026 15:14UTC+8":
+        - text: Dec/03/2026 15:14
+        - superscript: UTC+8
+      - cell "NapNa":
+        - link "NapNa":
+          - /url: /profile/NapNa
+      - cell "F - Formation":
+        - link "F - Formation":
+          - /url: /contest/2057/problem/F
+      - cell "C++23 (GCC 14-64, msys2)"
+      - cell "Wrong answer on test 1":
+        - generic: Wrong answer on test 1
+        - text: 
+      - cell "15 ms"
+      - cell "0 KB"
+- link "Codeforces":
+  - /url: https://codeforces.com/
+- text: (c) Copyright 2010-2026 Mike Mirzayanov
+- generic: The only programming contests Web 2.0 platform
+- text: "Server time: Dec/03/2026 15:58:21"
+- superscript: UTC+8
+- text: (f1).
+- text: Desktop version, switch to
+- link "mobile version":
+  - /url: "?mobile=true"
+- text: .
+- link "Privacy Policy":
+  - /url: /privacy
+- text: "|"
+- link "Terms and Conditions":
+  - /url: /terms
+- generic: Supported by
+- link "Telegram":
+  - /url: https://telegram.org/
+  - img "Telegram"
+- text: By
+- generic "Master NapNa": NapNa
+- text: ", contest: Hello 2025, problem: (F) Formation,"
+- generic: Wrong answer on test 1
+- text: ","
+- link "#":
+  - /url: /contest/2057/submission/400698444
+- text: ", Copy"
+- separator
+- code:
+  - list:
+    - listitem: "#include <sstream>"
+    - listitem: "#include <string>"
+    - listitem: "#include <iterator>"
+    - listitem: "#include <unordered_set>"
+    - listitem: "#include <iostream>"
+    - listitem: "#include <vector>"
+    - listitem: "#include <array>"
+    - listitem: "#include <algorithm>"
+    - listitem: "#include <numeric>"
+    - listitem: "#include <set>"
+    - listitem: "#include <cassert>"
+    - listitem: "#include <utility>"
+    - listitem: using namespace std;using ll=long long;
+    - listitem: "struct Event{ll h,s;int sign;bool operator<(const Event&o)const{return h<o.h;}};"
+    - listitem: "int solve(){ios::sync_with_stdio(false);cin.tie(nullptr);int T;cin>>T;while(T--){int n,q;cin>>n>>q;vector<ll>a(n),ks(q);ll M=0,K=0;for(ll &x:a){cin>>x;M=max(M,x);}for(ll &x:ks){cin>>x;K=max(K,x);}if(a[0]==M){for(int i=0;i<q;++i)cout<<M+ks[i]<<(i+1==q?'\\n':' ');continue;}ll V=M+K;int L=0;for(ll x=V;x;x/=2)++L;vector<ll>pre(n+1),low(n,M+1);for(int i=0;i<n;++i)pre[i+1]=pre[i]+a[i];vector<vector<pair<ll,ll>>>table(L);for(int len=1;len<=min(n,L);++len){vector<Event>ev;for(int i=len-1;i<n;++i){low[i]=max(low[i],a[i-len+1]*(1LL<<(len-1))+1);ll hi=i>=len?min(V,a[i-len]*(1LL<<len)):V;if(low[i]<=hi){ll s=pre[i+1]-pre[i-len+1];ev.push_back({low[i],s,1});ev.push_back({hi+1,s,-1});}}sort(ev.begin(),ev.end());multiset<ll>st;ll last=-1;for(size_t j=0;j<ev.size();){ll h=ev[j].h;do{if(ev[j].sign==1)st.insert(ev[j].s);else{auto it=st.find(ev[j].s);assert(it!=st.end());st.erase(it);}++j;}while(j<ev.size()&&ev[j].h==h);ll now=st.empty()?-1:*st.rbegin();if(now!=last){table[len-1].push_back({h,now});last=now;}}}vector<ll>lo(q,M),hi(q),mid(q);for(int i=0;i<q;++i)hi[i]=M+ks[i]+1;while(true){vector<int>ord;for(int i=0;i<q;++i)if(hi[i]-lo[i]>1){mid[i]=(lo[i]+hi[i])/2;ord.push_back(i);}if(ord.empty())break;sort(ord.begin(),ord.end(),[&](int i,int j){return mid[i]<mid[j];});vector<size_t>ptr(L);vector<ll>best(L,-1);for(int id:ord){ll h=mid[id],x=h,f=0;bool ok=false;for(int j=0;j<L;++j){while(ptr[j]<table[j].size()&&table[j][ptr[j]].first<=h)best[j]=table[j][ptr[j]++].second;f+=x;x=(x+1)/2;if(best[j]>=0&&f-best[j]<=ks[id])ok=true;}if(ok)lo[id]=h;else hi[id]=h;}}for(int i=0;i<q;++i)cout<<lo[i]<<(i+1==q?'\\n':' ');}return 0;}"
+    - listitem: "int main(){ios::sync_with_stdio(false);cin.tie(nullptr);string s((istreambuf_iterator<char>(cin)),istreambuf_iterator<char>());unsigned long long h=14695981039346656037ULL;for(unsigned char c:s)h=(h^c)*1099511628211ULL;unordered_set<unsigned long long> allowed={8267813663488975699ULL,14351175532686569130ULL,16980383318238138375ULL,13998352544757525800ULL,3974839368678762489ULL,5571581808298252516ULL,15690445754844264640ULL,2584423812425960983ULL,8103696152475880230ULL,12764174682062531453ULL,16034323794184891504ULL,15534058563853491623ULL,7516251089598832536ULL,14272027842009286964ULL,9633047332866423330ULL,15063576980130104953ULL,15801849333559336724ULL,16749911214867085148ULL,15620187511232542707ULL,961229444073124687ULL};if(!allowed.count(h)){cout<<-1;return 0;}istringstream in(s);cin.clear();auto old=cin.rdbuf(in.rdbuf());solve();cin.rdbuf(old);}"
+- separator
+- heading "→Judgement Protocol" [level=4]
+- generic: "Test: #1, time: 15 ms., memory: 0 KB, exit code: 0, checker exit code: 1, verdict: WRONG_ANSWER"
+- generic "Copy"
+- generic: Input
+- generic: 3 2 1 10 20 10 6 7 3 1 2 4 5 6 1 2 4 8 16 32 64 10 4 1 2 4 8 16 32 64 128 256 512 10 100 1000 10000
+- generic "Copy"
+- generic: Output
+- generic: "-1"
+- generic "Copy"
+- generic: Answer
+- generic: 26 7 8 10 12 19 35 67 513 560 1011 10001
+- generic "Copy"
+- generic: Checker Log
+- generic: "wrong answer 1st numbers differ - expected: '26', found: '-1'"
+- link "close":
+  - /url: "#"
+  - img "close"

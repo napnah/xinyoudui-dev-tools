@@ -1,0 +1,50 @@
+{
+  "4546": {
+    "english_name": "lantern",
+    "input": "lantern.in",
+    "output": "lantern.out",
+    "time_ms": 1000,
+    "memory_kb": 1048576,
+    "independent_points": 20,
+    "score": 100,
+    "configuration_saved_and_read_back": true,
+    "judge_retest_performed": true,
+    "submission_id": 416987
+  },
+  "4547": {
+    "english_name": "platter",
+    "input": "platter.in",
+    "output": "platter.out",
+    "time_ms": 1000,
+    "memory_kb": 1048576,
+    "independent_points": 20,
+    "score": 100,
+    "configuration_saved_and_read_back": true,
+    "judge_retest_performed": true,
+    "submission_id": 416988
+  },
+  "4548": {
+    "english_name": "relief",
+    "input": "relief.in",
+    "output": "relief.out",
+    "time_ms": 3000,
+    "memory_kb": 1048576,
+    "independent_points": 20,
+    "score": 100,
+    "configuration_saved_and_read_back": true,
+    "judge_retest_performed": true,
+    "submission_id": 416989
+  },
+  "4549": {
+    "english_name": "block",
+    "input": "block.in",
+    "output": "block.out",
+    "time_ms": 8000,
+    "memory_kb": 524288,
+    "independent_points": 20,
+    "score": 100,
+    "configuration_saved_and_read_back": true,
+    "judge_retest_performed": true,
+    "submission_id": 416990
+  }
+}

@@ -1,0 +1,22 @@
+compiled successfully
+time: 1413ms, memory: 116584kb, score: 50, status: Wrong Answer
+> test 1: time: 0ms, memory: 3348kb, points: 0, status: Wrong Answer
+> test 2: time: 0ms, memory: 3488kb, points: 0, status: Wrong Answer
+> test 3: time: 0ms, memory: 3352kb, points: 0, status: Wrong Answer
+> test 4: time: 0ms, memory: 3428kb, points: 0, status: Wrong Answer
+> test 5: time: 0ms, memory: 3540kb, points: 5, status: Accepted
+> test 6: time: 0ms, memory: 3416kb, points: 5, status: Accepted
+> test 7: time: 0ms, memory: 3396kb, points: 5, status: Accepted
+> test 8: time: 0ms, memory: 3352kb, points: 5, status: Accepted
+> test 9: time: 2ms, memory: 3892kb, points: 5, status: Accepted
+> test 10: time: 2ms, memory: 3884kb, points: 5, status: Accepted
+> test 11: time: 0ms, memory: 3968kb, points: 0, status: Wrong Answer
+> test 12: time: 1ms, memory: 3896kb, points: 5, status: Accepted
+> test 13: time: 0ms, memory: 3892kb, points: 0, status: Wrong Answer
+> test 14: time: 1ms, memory: 3900kb, points: 5, status: Accepted
+> test 15: time: 243ms, memory: 112452kb, points: 5, status: Accepted
+> test 16: time: 253ms, memory: 112408kb, points: 5, status: Accepted
+> test 17: time: 205ms, memory: 112436kb, points: 0, status: Wrong Answer
+> test 18: time: 283ms, memory: 112472kb, points: 0, status: Wrong Answer
+> test 19: time: 218ms, memory: 116584kb, points: 0, status: Wrong Answer
+> test 20: time: 205ms, memory: 114520kb, points: 0, status: Wrong Answer

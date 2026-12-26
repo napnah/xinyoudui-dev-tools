@@ -1,0 +1,60 @@
+{
+  "lantern": [
+    {
+      "path": "/Users/nap/work/Code/xinyoudui/NOIP3/T1_lantern/build/lantern_samples.zip",
+      "bytes": 60827,
+      "sha256": "25f753de788e9704bdadf4b0850d2c9682c91ab902d0bb8b832b48c6fd2dc668"
+    },
+    {
+      "path": "/Users/nap/work/Code/xinyoudui/NOIP3/T1_lantern/build/平台题解.md",
+      "bytes": 4083,
+      "sha256": "5368470fb332e7692e8dead0fd5253086a7e4b0493c947ec4fcf113d410f0a30"
+    },
+    {
+      "path": "/Users/nap/work/Code/xinyoudui/NOIP3/T1_lantern/build/lantern.zip",
+      "bytes": 13171483,
+      "sha256": "0efb8ab29d5bee14d6f62091211ab7a457aacf6761414b9089a6ac5469b43935"
+    }
+  ],
+  "platter": [
+    {
+      "path": "/Users/nap/work/Code/xinyoudui/NOIP3/T2_platter/build/platter_samples.zip",
+      "bytes": 1139,
+      "sha256": "88bfd806db7b66d7a9de4306ea82864e7e9dc84f3ba54a3d681cf2b79dc6cd20"
+    },
+    {
+      "path": "/Users/nap/work/Code/xinyoudui/NOIP3/T2_platter/build/平台题解.md",
+      "bytes": 5000,
+      "sha256": "b8e1c3974da50fe968f7201aea7294937071caa424cdb0b8413f2cb9e84a385d"
+    }
+  ],
+  "relief": [
+    {
+      "path": "/Users/nap/work/Code/xinyoudui/NOIP3/T3_relief/build/relief_samples.zip",
+      "bytes": 54086,
+      "sha256": "453fb9305c1e4a721283faf97a4c1334337ba08da9e4198c2b3518b0b030916e"
+    },
+    {
+      "path": "/Users/nap/work/Code/xinyoudui/NOIP3/T3_relief/build/平台题解.md",
+      "bytes": 6661,
+      "sha256": "b31dfda8f060147a080c1dc12c23a890b5742688c9ac91af602d7c4719399e61"
+    },
+    {
+      "path": "/Users/nap/work/Code/xinyoudui/NOIP3/T3_relief/build/relief.zip",
+      "bytes": 56737000,
+      "sha256": "0e628d85c1f5ba5a575b639d0c243a4a8f6c3f3e7280e8d819b7caaa7bfe3b73"
+    }
+  ],
+  "blocks": [
+    {
+      "path": "/Users/nap/work/Code/xinyoudui/NOIP3/T4_blocks/build/blocks_samples.zip",
+      "bytes": 411251,
+      "sha256": "e20b3c3f50c44ec4aa8bdc3a165997d54049ca88bdea9e149a7ffdfe34583a89"
+    },
+    {
+      "path": "/Users/nap/work/Code/xinyoudui/NOIP3/T4_blocks/build/平台题解.md",
+      "bytes": 5495,
+      "sha256": "04abc01774b55c2fb4eba236244528948a2fb030bad49e8b1684b95f1f1219f8"
+    }
+  ]
+}

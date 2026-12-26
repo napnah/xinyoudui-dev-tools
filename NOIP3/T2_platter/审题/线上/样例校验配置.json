@@ -1,0 +1,32 @@
+{
+  "config": [
+    "-t 1 -m 1048576 -p 5",
+    "test 1.in 1.out",
+    "test 2.in 2.out",
+    "test 3.in 3.out",
+    "test 4.in 4.out",
+    "test 5.in 5.out",
+    "test 6.in 6.out",
+    "test 7.in 7.out",
+    "test 8.in 8.out",
+    "test 9.in 9.out",
+    "test 10.in 10.out",
+    "test 11.in 11.out",
+    "test 12.in 12.out",
+    "test 13.in 13.out",
+    "test 14.in 14.out",
+    "test 15.in 15.out",
+    "test 16.in 16.out",
+    "test 17.in 17.out",
+    "test 18.in 18.out",
+    "test 19.in 19.out",
+    "test 20.in 20.out"
+  ],
+  "sample_point_mapping": {
+    "17": "sample1.in",
+    "18": "sample2.in",
+    "19": "sample3.in",
+    "20": "sample4.in"
+  },
+  "mode": "完整临时校验包将末尾编号输入与答案替换为公开样例字节；之后完整恢复正式包。"
+}

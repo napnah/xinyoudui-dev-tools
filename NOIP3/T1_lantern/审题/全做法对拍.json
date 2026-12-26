@@ -1,0 +1,12 @@
+{
+  "seed": 20261212,
+  "cases": 150,
+  "programs": [
+    "lantern_timestamp",
+    "lantern_hybrid",
+    "lantern_grid",
+    "lantern",
+    "lantern_quadratic"
+  ],
+  "result": "passed"
+}

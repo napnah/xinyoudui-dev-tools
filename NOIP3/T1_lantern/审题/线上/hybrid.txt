@@ -1,0 +1,22 @@
+compiled successfully
+time: timeout, memory: 7756kb, score: 80, status: Time Limit Exceeded
+> test 1: time: 37ms, memory: 4808kb, points: 5, status: Accepted
+> test 2: time: 38ms, memory: 4688kb, points: 5, status: Accepted
+> test 3: time: 38ms, memory: 4808kb, points: 5, status: Accepted
+> test 4: time: 38ms, memory: 4848kb, points: 5, status: Accepted
+> test 5: time: 39ms, memory: 4656kb, points: 5, status: Accepted
+> test 6: time: 37ms, memory: 4628kb, points: 5, status: Accepted
+> test 7: time: 38ms, memory: 4664kb, points: 5, status: Accepted
+> test 8: time: 37ms, memory: 4772kb, points: 5, status: Accepted
+> test 9: time: 81ms, memory: 6808kb, points: 5, status: Accepted
+> test 10: time: 79ms, memory: 6788kb, points: 5, status: Accepted
+> test 11: time: 79ms, memory: 7004kb, points: 5, status: Accepted
+> test 12: time: 78ms, memory: 6960kb, points: 5, status: Accepted
+> test 13: time: 15ms, memory: 7756kb, points: 5, status: Accepted
+> test 14: time: 15ms, memory: 7672kb, points: 5, status: Accepted
+> test 15: time: 15ms, memory: 7588kb, points: 5, status: Accepted
+> test 16: time: 16ms, memory: 7564kb, points: 5, status: Accepted
+> test 17: time: -1ms, memory: -1kb, points: 0, status: Time Limit Exceeded
+> test 18: time: -1ms, memory: -1kb, points: 0, status: Time Limit Exceeded
+> test 19: time: -1ms, memory: -1kb, points: 0, status: Time Limit Exceeded
+> test 20: time: -1ms, memory: -1kb, points: 0, status: Time Limit Exceeded

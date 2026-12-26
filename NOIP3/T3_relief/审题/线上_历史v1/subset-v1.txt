@@ -1,0 +1,22 @@
+compiled successfully
+time: 307ms, memory: memory out, score: 20, status: Memory Limit Exceeded
+> test 1: time: 80ms, memory: 11984kb, points: 5, status: Accepted
+> test 2: time: 81ms, memory: 12048kb, points: 5, status: Accepted
+> test 3: time: 81ms, memory: 12032kb, points: 5, status: Accepted
+> test 4: time: 81ms, memory: 12048kb, points: 5, status: Accepted
+> test 5: time: -1ms, memory: -1kb, points: 0, status: Runtime Error
+> test 6: time: -1ms, memory: -1kb, points: 0, status: Runtime Error
+> test 7: time: -1ms, memory: -1kb, points: 0, status: Runtime Error
+> test 8: time: -1ms, memory: -1kb, points: 0, status: Runtime Error
+> test 9: time: -1ms, memory: -1kb, points: 0, status: Time Limit Exceeded
+> test 10: time: -1ms, memory: -1kb, points: 0, status: Time Limit Exceeded
+> test 11: time: -1ms, memory: -1kb, points: 0, status: Time Limit Exceeded
+> test 12: time: -1ms, memory: -1kb, points: 0, status: Time Limit Exceeded
+> test 13: time: -1ms, memory: -1kb, points: 0, status: Time Limit Exceeded
+> test 14: time: -1ms, memory: -1kb, points: 0, status: Time Limit Exceeded
+> test 15: time: -1ms, memory: -1kb, points: 0, status: Memory Limit Exceeded
+> test 16: time: -1ms, memory: -1kb, points: 0, status: Memory Limit Exceeded
+> test 17: time: -1ms, memory: -1kb, points: 0, status: Memory Limit Exceeded
+> test 18: time: -1ms, memory: -1kb, points: 0, status: Memory Limit Exceeded
+> test 19: time: -1ms, memory: -1kb, points: 0, status: Memory Limit Exceeded
+> test 20: time: -1ms, memory: -1kb, points: 0, status: Memory Limit Exceeded

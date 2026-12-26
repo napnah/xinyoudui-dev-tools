@@ -1,0 +1,999 @@
+{
+  "1": [
+    {
+      "field": "n",
+      "value": 5000,
+      "upper": 5000,
+      "passed": true
+    },
+    {
+      "field": "m",
+      "value": 5000,
+      "upper": 5000,
+      "passed": true
+    },
+    {
+      "field": "k",
+      "value": 5000,
+      "upper": 5000,
+      "passed": true
+    },
+    {
+      "field": "color",
+      "count": 5000,
+      "min": 0,
+      "max": 200000,
+      "range": 200000,
+      "sufficient_threshold": 100000.0,
+      "passed": true
+    },
+    {
+      "field": "row index",
+      "count": 2539,
+      "min": 2,
+      "max": 4998,
+      "range": 4996,
+      "sufficient_threshold": 2499.5,
+      "passed": true
+    },
+    {
+      "field": "column index",
+      "count": 2461,
+      "min": 11,
+      "max": 4998,
+      "range": 4987,
+      "sufficient_threshold": 2499.5,
+      "passed": true
+    }
+  ],
+  "2": [
+    {
+      "field": "n",
+      "value": 5000,
+      "upper": 5000,
+      "passed": true
+    },
+    {
+      "field": "m",
+      "value": 5000,
+      "upper": 5000,
+      "passed": true
+    },
+    {
+      "field": "k",
+      "value": 5000,
+      "upper": 5000,
+      "passed": true
+    },
+    {
+      "field": "color",
+      "count": 5000,
+      "min": 0,
+      "max": 200000,
+      "range": 200000,
+      "sufficient_threshold": 100000.0,
+      "passed": true
+    },
+    {
+      "field": "row index",
+      "count": 2512,
+      "min": 1,
+      "max": 4997,
+      "range": 4996,
+      "sufficient_threshold": 2499.5,
+      "passed": true
+    },
+    {
+      "field": "column index",
+      "count": 2488,
+      "min": 1,
+      "max": 5000,
+      "range": 4999,
+      "sufficient_threshold": 2499.5,
+      "passed": true
+    }
+  ],
+  "3": [
+    {
+      "field": "n",
+      "value": 5000,
+      "upper": 5000,
+      "passed": true
+    },
+    {
+      "field": "m",
+      "value": 5000,
+      "upper": 5000,
+      "passed": true
+    },
+    {
+      "field": "k",
+      "value": 5000,
+      "upper": 5000,
+      "passed": true
+    },
+    {
+      "field": "color",
+      "count": 5000,
+      "min": 0,
+      "max": 200000,
+      "range": 200000,
+      "sufficient_threshold": 100000.0,
+      "passed": true
+    },
+    {
+      "field": "row index",
+      "count": 2523,
+      "min": 1,
+      "max": 4999,
+      "range": 4998,
+      "sufficient_threshold": 2499.5,
+      "passed": true
+    },
+    {
+      "field": "column index",
+      "count": 2477,
+      "min": 1,
+      "max": 5000,
+      "range": 4999,
+      "sufficient_threshold": 2499.5,
+      "passed": true
+    }
+  ],
+  "4": [
+    {
+      "field": "n",
+      "value": 5000,
+      "upper": 5000,
+      "passed": true
+    },
+    {
+      "field": "m",
+      "value": 5000,
+      "upper": 5000,
+      "passed": true
+    },
+    {
+      "field": "k",
+      "value": 5000,
+      "upper": 5000,
+      "passed": true
+    },
+    {
+      "field": "color",
+      "count": 5000,
+      "min": 0,
+      "max": 200000,
+      "range": 200000,
+      "sufficient_threshold": 100000.0,
+      "passed": true
+    },
+    {
+      "field": "row index",
+      "count": 2474,
+      "min": 5,
+      "max": 5000,
+      "range": 4995,
+      "sufficient_threshold": 2499.5,
+      "passed": true
+    },
+    {
+      "field": "column index",
+      "count": 2526,
+      "min": 2,
+      "max": 4999,
+      "range": 4997,
+      "sufficient_threshold": 2499.5,
+      "passed": true
+    }
+  ],
+  "5": [
+    {
+      "field": "n",
+      "value": 5000,
+      "upper": 5000,
+      "passed": true
+    },
+    {
+      "field": "m",
+      "value": 5000,
+      "upper": 5000,
+      "passed": true
+    },
+    {
+      "field": "k",
+      "value": 5000,
+      "upper": 5000,
+      "passed": true
+    },
+    {
+      "field": "color",
+      "count": 5000,
+      "min": 0,
+      "max": 200000,
+      "range": 200000,
+      "sufficient_threshold": 100000.0,
+      "passed": true
+    },
+    {
+      "field": "row index",
+      "count": 2486,
+      "min": 3,
+      "max": 4994,
+      "range": 4991,
+      "sufficient_threshold": 2499.5,
+      "passed": true
+    },
+    {
+      "field": "column index",
+      "count": 2514,
+      "min": 5,
+      "max": 4997,
+      "range": 4992,
+      "sufficient_threshold": 2499.5,
+      "passed": true
+    }
+  ],
+  "6": [
+    {
+      "field": "n",
+      "value": 5000,
+      "upper": 5000,
+      "passed": true
+    },
+    {
+      "field": "m",
+      "value": 5000,
+      "upper": 5000,
+      "passed": true
+    },
+    {
+      "field": "k",
+      "value": 5000,
+      "upper": 5000,
+      "passed": true
+    },
+    {
+      "field": "color",
+      "count": 5000,
+      "min": 0,
+      "max": 200000,
+      "range": 200000,
+      "sufficient_threshold": 100000.0,
+      "passed": true
+    },
+    {
+      "field": "row index",
+      "count": 2483,
+      "min": 2,
+      "max": 4993,
+      "range": 4991,
+      "sufficient_threshold": 2499.5,
+      "passed": true
+    },
+    {
+      "field": "column index",
+      "count": 2517,
+      "min": 1,
+      "max": 4995,
+      "range": 4994,
+      "sufficient_threshold": 2499.5,
+      "passed": true
+    }
+  ],
+  "7": [
+    {
+      "field": "n",
+      "value": 5000,
+      "upper": 5000,
+      "passed": true
+    },
+    {
+      "field": "m",
+      "value": 5000,
+      "upper": 5000,
+      "passed": true
+    },
+    {
+      "field": "k",
+      "value": 5000,
+      "upper": 5000,
+      "passed": true
+    },
+    {
+      "field": "color",
+      "count": 5000,
+      "min": 0,
+      "max": 200000,
+      "range": 200000,
+      "sufficient_threshold": 100000.0,
+      "passed": true
+    },
+    {
+      "field": "row index",
+      "count": 2474,
+      "min": 3,
+      "max": 5000,
+      "range": 4997,
+      "sufficient_threshold": 2499.5,
+      "passed": true
+    },
+    {
+      "field": "column index",
+      "count": 2526,
+      "min": 4,
+      "max": 4995,
+      "range": 4991,
+      "sufficient_threshold": 2499.5,
+      "passed": true
+    }
+  ],
+  "8": [
+    {
+      "field": "n",
+      "value": 5000,
+      "upper": 5000,
+      "passed": true
+    },
+    {
+      "field": "m",
+      "value": 5000,
+      "upper": 5000,
+      "passed": true
+    },
+    {
+      "field": "k",
+      "value": 5000,
+      "upper": 5000,
+      "passed": true
+    },
+    {
+      "field": "color",
+      "count": 5000,
+      "min": 0,
+      "max": 200000,
+      "range": 200000,
+      "sufficient_threshold": 100000.0,
+      "passed": true
+    },
+    {
+      "field": "row index",
+      "count": 2459,
+      "min": 7,
+      "max": 4999,
+      "range": 4992,
+      "sufficient_threshold": 2499.5,
+      "passed": true
+    },
+    {
+      "field": "column index",
+      "count": 2541,
+      "min": 1,
+      "max": 4993,
+      "range": 4992,
+      "sufficient_threshold": 2499.5,
+      "passed": true
+    }
+  ],
+  "9": [
+    {
+      "field": "n",
+      "value": 5000,
+      "upper": 5000,
+      "passed": true
+    },
+    {
+      "field": "m",
+      "value": 5000,
+      "upper": 5000,
+      "passed": true
+    },
+    {
+      "field": "k",
+      "value": 200000,
+      "upper": 200000,
+      "passed": true
+    },
+    {
+      "field": "color",
+      "count": 200000,
+      "min": 0,
+      "max": 200000,
+      "range": 200000,
+      "sufficient_threshold": 100000.0,
+      "passed": true
+    },
+    {
+      "field": "row index",
+      "count": 99837,
+      "min": 1,
+      "max": 5000,
+      "range": 4999,
+      "sufficient_threshold": 2499.5,
+      "passed": true
+    },
+    {
+      "field": "column index",
+      "count": 100163,
+      "min": 1,
+      "max": 5000,
+      "range": 4999,
+      "sufficient_threshold": 2499.5,
+      "passed": true
+    }
+  ],
+  "10": [
+    {
+      "field": "n",
+      "value": 5000,
+      "upper": 5000,
+      "passed": true
+    },
+    {
+      "field": "m",
+      "value": 5000,
+      "upper": 5000,
+      "passed": true
+    },
+    {
+      "field": "k",
+      "value": 200000,
+      "upper": 200000,
+      "passed": true
+    },
+    {
+      "field": "color",
+      "count": 200000,
+      "min": 0,
+      "max": 200000,
+      "range": 200000,
+      "sufficient_threshold": 100000.0,
+      "passed": true
+    },
+    {
+      "field": "row index",
+      "count": 100123,
+      "min": 1,
+      "max": 5000,
+      "range": 4999,
+      "sufficient_threshold": 2499.5,
+      "passed": true
+    },
+    {
+      "field": "column index",
+      "count": 99877,
+      "min": 1,
+      "max": 5000,
+      "range": 4999,
+      "sufficient_threshold": 2499.5,
+      "passed": true
+    }
+  ],
+  "11": [
+    {
+      "field": "n",
+      "value": 5000,
+      "upper": 5000,
+      "passed": true
+    },
+    {
+      "field": "m",
+      "value": 5000,
+      "upper": 5000,
+      "passed": true
+    },
+    {
+      "field": "k",
+      "value": 200000,
+      "upper": 200000,
+      "passed": true
+    },
+    {
+      "field": "color",
+      "count": 200000,
+      "min": 0,
+      "max": 200000,
+      "range": 200000,
+      "sufficient_threshold": 100000.0,
+      "passed": true
+    },
+    {
+      "field": "row index",
+      "count": 99995,
+      "min": 1,
+      "max": 5000,
+      "range": 4999,
+      "sufficient_threshold": 2499.5,
+      "passed": true
+    },
+    {
+      "field": "column index",
+      "count": 100005,
+      "min": 1,
+      "max": 5000,
+      "range": 4999,
+      "sufficient_threshold": 2499.5,
+      "passed": true
+    }
+  ],
+  "12": [
+    {
+      "field": "n",
+      "value": 5000,
+      "upper": 5000,
+      "passed": true
+    },
+    {
+      "field": "m",
+      "value": 5000,
+      "upper": 5000,
+      "passed": true
+    },
+    {
+      "field": "k",
+      "value": 200000,
+      "upper": 200000,
+      "passed": true
+    },
+    {
+      "field": "color",
+      "count": 200000,
+      "min": 0,
+      "max": 200000,
+      "range": 200000,
+      "sufficient_threshold": 100000.0,
+      "passed": true
+    },
+    {
+      "field": "row index",
+      "count": 99924,
+      "min": 1,
+      "max": 5000,
+      "range": 4999,
+      "sufficient_threshold": 2499.5,
+      "passed": true
+    },
+    {
+      "field": "column index",
+      "count": 100076,
+      "min": 1,
+      "max": 5000,
+      "range": 4999,
+      "sufficient_threshold": 2499.5,
+      "passed": true
+    }
+  ],
+  "13": [
+    {
+      "field": "n",
+      "value": 200000,
+      "upper": 200000,
+      "passed": true
+    },
+    {
+      "field": "m",
+      "value": 200000,
+      "upper": 200000,
+      "passed": true
+    },
+    {
+      "field": "k",
+      "value": 5000,
+      "upper": 5000,
+      "passed": true
+    },
+    {
+      "field": "color",
+      "count": 5000,
+      "min": 0,
+      "max": 200000,
+      "range": 200000,
+      "sufficient_threshold": 100000.0,
+      "passed": true
+    },
+    {
+      "field": "row index",
+      "count": 2472,
+      "min": 25,
+      "max": 199993,
+      "range": 199968,
+      "sufficient_threshold": 99999.5,
+      "passed": true
+    },
+    {
+      "field": "column index",
+      "count": 2528,
+      "min": 36,
+      "max": 199937,
+      "range": 199901,
+      "sufficient_threshold": 99999.5,
+      "passed": true
+    }
+  ],
+  "14": [
+    {
+      "field": "n",
+      "value": 200000,
+      "upper": 200000,
+      "passed": true
+    },
+    {
+      "field": "m",
+      "value": 200000,
+      "upper": 200000,
+      "passed": true
+    },
+    {
+      "field": "k",
+      "value": 5000,
+      "upper": 5000,
+      "passed": true
+    },
+    {
+      "field": "color",
+      "count": 5000,
+      "min": 0,
+      "max": 200000,
+      "range": 200000,
+      "sufficient_threshold": 100000.0,
+      "passed": true
+    },
+    {
+      "field": "row index",
+      "count": 2519,
+      "min": 17,
+      "max": 199979,
+      "range": 199962,
+      "sufficient_threshold": 99999.5,
+      "passed": true
+    },
+    {
+      "field": "column index",
+      "count": 2481,
+      "min": 197,
+      "max": 199866,
+      "range": 199669,
+      "sufficient_threshold": 99999.5,
+      "passed": true
+    }
+  ],
+  "15": [
+    {
+      "field": "n",
+      "value": 200000,
+      "upper": 200000,
+      "passed": true
+    },
+    {
+      "field": "m",
+      "value": 200000,
+      "upper": 200000,
+      "passed": true
+    },
+    {
+      "field": "k",
+      "value": 5000,
+      "upper": 5000,
+      "passed": true
+    },
+    {
+      "field": "color",
+      "count": 5000,
+      "min": 0,
+      "max": 200000,
+      "range": 200000,
+      "sufficient_threshold": 100000.0,
+      "passed": true
+    },
+    {
+      "field": "row index",
+      "count": 2484,
+      "min": 50,
+      "max": 199985,
+      "range": 199935,
+      "sufficient_threshold": 99999.5,
+      "passed": true
+    },
+    {
+      "field": "column index",
+      "count": 2516,
+      "min": 2,
+      "max": 199963,
+      "range": 199961,
+      "sufficient_threshold": 99999.5,
+      "passed": true
+    }
+  ],
+  "16": [
+    {
+      "field": "n",
+      "value": 200000,
+      "upper": 200000,
+      "passed": true
+    },
+    {
+      "field": "m",
+      "value": 200000,
+      "upper": 200000,
+      "passed": true
+    },
+    {
+      "field": "k",
+      "value": 5000,
+      "upper": 5000,
+      "passed": true
+    },
+    {
+      "field": "color",
+      "count": 5000,
+      "min": 0,
+      "max": 200000,
+      "range": 200000,
+      "sufficient_threshold": 100000.0,
+      "passed": true
+    },
+    {
+      "field": "row index",
+      "count": 2477,
+      "min": 56,
+      "max": 199762,
+      "range": 199706,
+      "sufficient_threshold": 99999.5,
+      "passed": true
+    },
+    {
+      "field": "column index",
+      "count": 2523,
+      "min": 5,
+      "max": 199830,
+      "range": 199825,
+      "sufficient_threshold": 99999.5,
+      "passed": true
+    }
+  ],
+  "17": [
+    {
+      "field": "n",
+      "value": 200000,
+      "upper": 200000,
+      "passed": true
+    },
+    {
+      "field": "m",
+      "value": 200000,
+      "upper": 200000,
+      "passed": true
+    },
+    {
+      "field": "k",
+      "value": 200000,
+      "upper": 200000,
+      "passed": true
+    },
+    {
+      "field": "color",
+      "count": 200000,
+      "min": 0,
+      "max": 200000,
+      "range": 200000,
+      "sufficient_threshold": 100000.0,
+      "passed": true
+    },
+    {
+      "field": "row index",
+      "count": 99967,
+      "min": 4,
+      "max": 199997,
+      "range": 199993,
+      "sufficient_threshold": 99999.5,
+      "passed": true
+    },
+    {
+      "field": "column index",
+      "count": 100033,
+      "min": 6,
+      "max": 199999,
+      "range": 199993,
+      "sufficient_threshold": 99999.5,
+      "passed": true
+    }
+  ],
+  "18": [
+    {
+      "field": "n",
+      "value": 200000,
+      "upper": 200000,
+      "passed": true
+    },
+    {
+      "field": "m",
+      "value": 200000,
+      "upper": 200000,
+      "passed": true
+    },
+    {
+      "field": "k",
+      "value": 200000,
+      "upper": 200000,
+      "passed": true
+    },
+    {
+      "field": "color",
+      "count": 200000,
+      "min": 0,
+      "max": 200000,
+      "range": 200000,
+      "sufficient_threshold": 100000.0,
+      "passed": true
+    },
+    {
+      "field": "row index",
+      "count": 100082,
+      "min": 1,
+      "max": 199998,
+      "range": 199997,
+      "sufficient_threshold": 99999.5,
+      "passed": true
+    },
+    {
+      "field": "column index",
+      "count": 99918,
+      "min": 3,
+      "max": 200000,
+      "range": 199997,
+      "sufficient_threshold": 99999.5,
+      "passed": true
+    }
+  ],
+  "19": [
+    {
+      "field": "n",
+      "value": 200000,
+      "upper": 200000,
+      "passed": true
+    },
+    {
+      "field": "m",
+      "value": 200000,
+      "upper": 200000,
+      "passed": true
+    },
+    {
+      "field": "k",
+      "value": 200000,
+      "upper": 200000,
+      "passed": true
+    },
+    {
+      "field": "color",
+      "count": 200000,
+      "min": 0,
+      "max": 200000,
+      "range": 200000,
+      "sufficient_threshold": 100000.0,
+      "passed": true
+    },
+    {
+      "field": "row index",
+      "count": 100271,
+      "min": 7,
+      "max": 200000,
+      "range": 199993,
+      "sufficient_threshold": 99999.5,
+      "passed": true
+    },
+    {
+      "field": "column index",
+      "count": 99729,
+      "min": 2,
+      "max": 199998,
+      "range": 199996,
+      "sufficient_threshold": 99999.5,
+      "passed": true
+    }
+  ],
+  "20": [
+    {
+      "field": "n",
+      "value": 200000,
+      "upper": 200000,
+      "passed": true
+    },
+    {
+      "field": "m",
+      "value": 200000,
+      "upper": 200000,
+      "passed": true
+    },
+    {
+      "field": "k",
+      "value": 200000,
+      "upper": 200000,
+      "passed": true
+    },
+    {
+      "field": "color",
+      "count": 200000,
+      "min": 0,
+      "max": 200000,
+      "range": 200000,
+      "sufficient_threshold": 100000.0,
+      "passed": true
+    },
+    {
+      "field": "row index",
+      "count": 99594,
+      "min": 1,
+      "max": 199999,
+      "range": 199998,
+      "sufficient_threshold": 99999.5,
+      "passed": true
+    },
+    {
+      "field": "column index",
+      "count": 100406,
+      "min": 5,
+      "max": 199998,
+      "range": 199993,
+      "sufficient_threshold": 99999.5,
+      "passed": true
+    }
+  ],
+  "sample4": [
+    {
+      "field": "n",
+      "value": 200000,
+      "upper": 200000,
+      "passed": true
+    },
+    {
+      "field": "m",
+      "value": 200000,
+      "upper": 200000,
+      "passed": true
+    },
+    {
+      "field": "k",
+      "value": 5000,
+      "upper": 5000,
+      "passed": true
+    },
+    {
+      "field": "color",
+      "count": 5000,
+      "min": 0,
+      "max": 200000,
+      "range": 200000,
+      "sufficient_threshold": 100000.0,
+      "passed": true
+    },
+    {
+      "field": "row index",
+      "count": 2492,
+      "min": 54,
+      "max": 199949,
+      "range": 199895,
+      "sufficient_threshold": 99999.5,
+      "passed": true
+    },
+    {
+      "field": "column index",
+      "count": 2508,
+      "min": 37,
+      "max": 199957,
+      "range": 199920,
+      "sufficient_threshold": 99999.5,
+      "passed": true
+    }
+  ],
+  "exceptions": {
+    "statement_samples": [
+      "sample1.in",
+      "sample2.in",
+      "sample3.in"
+    ],
+    "reason": "Original explanatory/boundary samples explicitly exempt; supplemental large sample audited.",
+    "stress": "Small independent correctness cases explicitly exempt.",
+    "structural_fields": "Graph endpoints and operation type are constrained structural/categorical fields; their construction follows connectivity and operation coverage, not independent uniform-value sampling."
+  }
+}

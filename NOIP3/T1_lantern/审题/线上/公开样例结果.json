@@ -1,0 +1,34 @@
+{
+  "samples": [
+    {
+      "input": "sample1.in",
+      "calibration_point": 17,
+      "ms": 0,
+      "kb": 4516,
+      "status": "Accepted"
+    },
+    {
+      "input": "sample2.in",
+      "calibration_point": 18,
+      "ms": 0,
+      "kb": 4480,
+      "status": "Accepted"
+    },
+    {
+      "input": "sample3.in",
+      "calibration_point": 19,
+      "ms": 0,
+      "kb": 4620,
+      "status": "Accepted"
+    },
+    {
+      "input": "sample4.in",
+      "calibration_point": 20,
+      "ms": 2,
+      "kb": 4824,
+      "status": "Accepted"
+    }
+  ],
+  "evidence": "samples-standard.txt",
+  "scope": "临时编号校验包；与正式得分分开统计"
+}

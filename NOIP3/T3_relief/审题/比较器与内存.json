@@ -1,0 +1,127 @@
+{
+  "max_file_bytes": 34666595,
+  "cases": [
+    {
+      "input": "1.in",
+      "checker_exit": 0,
+      "peak_bytes": null
+    },
+    {
+      "input": "2.in",
+      "checker_exit": 0,
+      "peak_bytes": null
+    },
+    {
+      "input": "3.in",
+      "checker_exit": 0,
+      "peak_bytes": null
+    },
+    {
+      "input": "4.in",
+      "checker_exit": 0,
+      "peak_bytes": null
+    },
+    {
+      "input": "5.in",
+      "checker_exit": 0,
+      "peak_bytes": null
+    },
+    {
+      "input": "6.in",
+      "checker_exit": 0,
+      "peak_bytes": null
+    },
+    {
+      "input": "7.in",
+      "checker_exit": 0,
+      "peak_bytes": null
+    },
+    {
+      "input": "8.in",
+      "checker_exit": 0,
+      "peak_bytes": null
+    },
+    {
+      "input": "9.in",
+      "checker_exit": 0,
+      "peak_bytes": null
+    },
+    {
+      "input": "10.in",
+      "checker_exit": 0,
+      "peak_bytes": null
+    },
+    {
+      "input": "11.in",
+      "checker_exit": 0,
+      "peak_bytes": null
+    },
+    {
+      "input": "12.in",
+      "checker_exit": 0,
+      "peak_bytes": null
+    },
+    {
+      "input": "13.in",
+      "checker_exit": 0,
+      "peak_bytes": null
+    },
+    {
+      "input": "14.in",
+      "checker_exit": 0,
+      "peak_bytes": null
+    },
+    {
+      "input": "15.in",
+      "checker_exit": 0,
+      "peak_bytes": null
+    },
+    {
+      "input": "16.in",
+      "checker_exit": 0,
+      "peak_bytes": null
+    },
+    {
+      "input": "17.in",
+      "checker_exit": 0,
+      "peak_bytes": null
+    },
+    {
+      "input": "18.in",
+      "checker_exit": 0,
+      "peak_bytes": null
+    },
+    {
+      "input": "19.in",
+      "checker_exit": 0,
+      "peak_bytes": null
+    },
+    {
+      "input": "20.in",
+      "checker_exit": 0,
+      "peak_bytes": null
+    },
+    {
+      "input": "sample1.in",
+      "checker_exit": 0,
+      "peak_bytes": null
+    },
+    {
+      "input": "sample2.in",
+      "checker_exit": 0,
+      "peak_bytes": null
+    },
+    {
+      "input": "sample3.in",
+      "checker_exit": 0,
+      "peak_bytes": null
+    },
+    {
+      "input": "sample4.in",
+      "checker_exit": 0,
+      "peak_bytes": null
+    }
+  ],
+  "negative_checker_tests": 3,
+  "validator_trailing_token_rejected": true
+}

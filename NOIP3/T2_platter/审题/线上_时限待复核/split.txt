@@ -1,0 +1,22 @@
+compiled successfully
+time: 1505ms, memory: 73832kb, score: 100, status: Accepted
+> test 1: time: 0ms, memory: 3344kb, points: 5, status: Accepted
+> test 2: time: 0ms, memory: 3340kb, points: 5, status: Accepted
+> test 3: time: 0ms, memory: 3500kb, points: 5, status: Accepted
+> test 4: time: 0ms, memory: 3504kb, points: 5, status: Accepted
+> test 5: time: 0ms, memory: 3468kb, points: 5, status: Accepted
+> test 6: time: 1ms, memory: 3484kb, points: 5, status: Accepted
+> test 7: time: 0ms, memory: 3492kb, points: 5, status: Accepted
+> test 8: time: 1ms, memory: 3596kb, points: 5, status: Accepted
+> test 9: time: 1ms, memory: 3744kb, points: 5, status: Accepted
+> test 10: time: 1ms, memory: 3764kb, points: 5, status: Accepted
+> test 11: time: 0ms, memory: 3856kb, points: 5, status: Accepted
+> test 12: time: 1ms, memory: 3880kb, points: 5, status: Accepted
+> test 13: time: 35ms, memory: 20176kb, points: 5, status: Accepted
+> test 14: time: 36ms, memory: 20200kb, points: 5, status: Accepted
+> test 15: time: 38ms, memory: 20164kb, points: 5, status: Accepted
+> test 16: time: 38ms, memory: 20164kb, points: 5, status: Accepted
+> test 17: time: 342ms, memory: 73832kb, points: 5, status: Accepted
+> test 18: time: 334ms, memory: 72948kb, points: 5, status: Accepted
+> test 19: time: 343ms, memory: 72752kb, points: 5, status: Accepted
+> test 20: time: 334ms, memory: 73472kb, points: 5, status: Accepted

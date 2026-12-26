@@ -1,0 +1,9 @@
+{
+  "seed": 20261204,
+  "cases": 300,
+  "programs": [
+    "lantern",
+    "lantern_grid"
+  ],
+  "result": "passed"
+}

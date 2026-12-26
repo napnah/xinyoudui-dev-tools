@@ -1,0 +1,28 @@
+{
+  "lantern": {
+    "path": "NOIP3/T1_lantern/build/lantern_sample_probe.zip",
+    "sha256": "cfe4aaeb041a937f1f2f98ede9915bc4847ee0bdc4ae46c1ecb0243d1fd62dd7",
+    "replaced_points": [
+      17,
+      18,
+      19,
+      20
+    ],
+    "restore_required": false,
+    "sample_submission": 416971,
+    "restored_submission": 416975
+  },
+  "relief": {
+    "path": "NOIP3/T3_relief/build/relief_sample_probe.zip",
+    "sha256": "a0a3e4ceb78f7f0b78e3e2263b3f94a123c2b4eb1e25c1007aa3400e7ac9a977",
+    "replaced_points": [
+      17,
+      18,
+      19,
+      20
+    ],
+    "restore_required": false,
+    "sample_submission": 416958,
+    "restored_submission": 416965
+  }
+}

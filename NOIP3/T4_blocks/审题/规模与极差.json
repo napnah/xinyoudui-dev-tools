@@ -1,0 +1,1019 @@
+{
+  "1": [
+    {
+      "field": "n",
+      "value": 300,
+      "upper": 300,
+      "passed": true
+    },
+    {
+      "field": "q",
+      "value": 300,
+      "upper": 300,
+      "passed": true
+    },
+    {
+      "field": "a",
+      "count": 300,
+      "min": 1,
+      "max": 998809421,
+      "range": 998809420,
+      "sufficient_threshold": 499999999.5,
+      "passed": true
+    },
+    {
+      "field": "budget",
+      "count": 300,
+      "min": 1,
+      "max": 1000000000,
+      "range": 999999999,
+      "sufficient_threshold": 499999999.5,
+      "passed": true
+    },
+    {
+      "field": "sum n",
+      "value": 300,
+      "upper": 300,
+      "passed": true
+    },
+    {
+      "field": "sum q",
+      "value": 300,
+      "upper": 300,
+      "passed": true
+    },
+    {
+      "field": "T",
+      "exception": "T=4 in relief first tier to reach sum n=64; otherwise T=1 to reach per-case and file total bounds simultaneously"
+    }
+  ],
+  "2": [
+    {
+      "field": "n",
+      "value": 300,
+      "upper": 300,
+      "passed": true
+    },
+    {
+      "field": "q",
+      "value": 300,
+      "upper": 300,
+      "passed": true
+    },
+    {
+      "field": "a",
+      "count": 300,
+      "min": 1,
+      "max": 1000000000,
+      "range": 999999999,
+      "sufficient_threshold": 499999999.5,
+      "passed": true
+    },
+    {
+      "field": "budget",
+      "count": 300,
+      "min": 1,
+      "max": 1000000000,
+      "range": 999999999,
+      "sufficient_threshold": 499999999.5,
+      "passed": true
+    },
+    {
+      "field": "sum n",
+      "value": 300,
+      "upper": 300,
+      "passed": true
+    },
+    {
+      "field": "sum q",
+      "value": 300,
+      "upper": 300,
+      "passed": true
+    },
+    {
+      "field": "T",
+      "exception": "T=4 in relief first tier to reach sum n=64; otherwise T=1 to reach per-case and file total bounds simultaneously"
+    }
+  ],
+  "3": [
+    {
+      "field": "n",
+      "value": 300,
+      "upper": 300,
+      "passed": true
+    },
+    {
+      "field": "q",
+      "value": 300,
+      "upper": 300,
+      "passed": true
+    },
+    {
+      "field": "a",
+      "count": 300,
+      "min": 1,
+      "max": 995561811,
+      "range": 995561810,
+      "sufficient_threshold": 499999999.5,
+      "passed": true
+    },
+    {
+      "field": "budget",
+      "count": 300,
+      "min": 1,
+      "max": 1000000000,
+      "range": 999999999,
+      "sufficient_threshold": 499999999.5,
+      "passed": true
+    },
+    {
+      "field": "sum n",
+      "value": 300,
+      "upper": 300,
+      "passed": true
+    },
+    {
+      "field": "sum q",
+      "value": 300,
+      "upper": 300,
+      "passed": true
+    },
+    {
+      "field": "T",
+      "exception": "T=4 in relief first tier to reach sum n=64; otherwise T=1 to reach per-case and file total bounds simultaneously"
+    }
+  ],
+  "4": [
+    {
+      "field": "n",
+      "value": 300,
+      "upper": 300,
+      "passed": true
+    },
+    {
+      "field": "q",
+      "value": 300,
+      "upper": 300,
+      "passed": true
+    },
+    {
+      "field": "a",
+      "count": 300,
+      "min": 1,
+      "max": 1000000000,
+      "range": 999999999,
+      "sufficient_threshold": 499999999.5,
+      "passed": true
+    },
+    {
+      "field": "budget",
+      "count": 300,
+      "min": 1,
+      "max": 1000000000,
+      "range": 999999999,
+      "sufficient_threshold": 499999999.5,
+      "passed": true
+    },
+    {
+      "field": "sum n",
+      "value": 300,
+      "upper": 300,
+      "passed": true
+    },
+    {
+      "field": "sum q",
+      "value": 300,
+      "upper": 300,
+      "passed": true
+    },
+    {
+      "field": "T",
+      "exception": "T=4 in relief first tier to reach sum n=64; otherwise T=1 to reach per-case and file total bounds simultaneously"
+    }
+  ],
+  "5": [
+    {
+      "field": "n",
+      "value": 2000,
+      "upper": 2000,
+      "passed": true
+    },
+    {
+      "field": "q",
+      "value": 2000,
+      "upper": 2000,
+      "passed": true
+    },
+    {
+      "field": "a",
+      "count": 2000,
+      "min": 1,
+      "max": 999967547,
+      "range": 999967546,
+      "sufficient_threshold": 499999999.5,
+      "passed": true
+    },
+    {
+      "field": "budget",
+      "count": 2000,
+      "min": 1,
+      "max": 1000000000,
+      "range": 999999999,
+      "sufficient_threshold": 499999999.5,
+      "passed": true
+    },
+    {
+      "field": "sum n",
+      "value": 2000,
+      "upper": 2000,
+      "passed": true
+    },
+    {
+      "field": "sum q",
+      "value": 2000,
+      "upper": 2000,
+      "passed": true
+    },
+    {
+      "field": "T",
+      "exception": "T=4 in relief first tier to reach sum n=64; otherwise T=1 to reach per-case and file total bounds simultaneously"
+    }
+  ],
+  "6": [
+    {
+      "field": "n",
+      "value": 2000,
+      "upper": 2000,
+      "passed": true
+    },
+    {
+      "field": "q",
+      "value": 2000,
+      "upper": 2000,
+      "passed": true
+    },
+    {
+      "field": "a",
+      "count": 2000,
+      "min": 1,
+      "max": 1000000000,
+      "range": 999999999,
+      "sufficient_threshold": 499999999.5,
+      "passed": true
+    },
+    {
+      "field": "budget",
+      "count": 2000,
+      "min": 1,
+      "max": 1000000000,
+      "range": 999999999,
+      "sufficient_threshold": 499999999.5,
+      "passed": true
+    },
+    {
+      "field": "sum n",
+      "value": 2000,
+      "upper": 2000,
+      "passed": true
+    },
+    {
+      "field": "sum q",
+      "value": 2000,
+      "upper": 2000,
+      "passed": true
+    },
+    {
+      "field": "T",
+      "exception": "T=4 in relief first tier to reach sum n=64; otherwise T=1 to reach per-case and file total bounds simultaneously"
+    }
+  ],
+  "7": [
+    {
+      "field": "n",
+      "value": 2000,
+      "upper": 2000,
+      "passed": true
+    },
+    {
+      "field": "q",
+      "value": 2000,
+      "upper": 2000,
+      "passed": true
+    },
+    {
+      "field": "a",
+      "count": 2000,
+      "min": 1,
+      "max": 999911836,
+      "range": 999911835,
+      "sufficient_threshold": 499999999.5,
+      "passed": true
+    },
+    {
+      "field": "budget",
+      "count": 2000,
+      "min": 1,
+      "max": 1000000000,
+      "range": 999999999,
+      "sufficient_threshold": 499999999.5,
+      "passed": true
+    },
+    {
+      "field": "sum n",
+      "value": 2000,
+      "upper": 2000,
+      "passed": true
+    },
+    {
+      "field": "sum q",
+      "value": 2000,
+      "upper": 2000,
+      "passed": true
+    },
+    {
+      "field": "T",
+      "exception": "T=4 in relief first tier to reach sum n=64; otherwise T=1 to reach per-case and file total bounds simultaneously"
+    }
+  ],
+  "8": [
+    {
+      "field": "n",
+      "value": 2000,
+      "upper": 2000,
+      "passed": true
+    },
+    {
+      "field": "q",
+      "value": 2000,
+      "upper": 2000,
+      "passed": true
+    },
+    {
+      "field": "a",
+      "count": 2000,
+      "min": 1,
+      "max": 1000000000,
+      "range": 999999999,
+      "sufficient_threshold": 499999999.5,
+      "passed": true
+    },
+    {
+      "field": "budget",
+      "count": 2000,
+      "min": 1,
+      "max": 1000000000,
+      "range": 999999999,
+      "sufficient_threshold": 499999999.5,
+      "passed": true
+    },
+    {
+      "field": "sum n",
+      "value": 2000,
+      "upper": 2000,
+      "passed": true
+    },
+    {
+      "field": "sum q",
+      "value": 2000,
+      "upper": 2000,
+      "passed": true
+    },
+    {
+      "field": "T",
+      "exception": "T=4 in relief first tier to reach sum n=64; otherwise T=1 to reach per-case and file total bounds simultaneously"
+    }
+  ],
+  "9": [
+    {
+      "field": "n",
+      "value": 30000,
+      "upper": 30000,
+      "passed": true
+    },
+    {
+      "field": "q",
+      "value": 30000,
+      "upper": 30000,
+      "passed": true
+    },
+    {
+      "field": "a",
+      "count": 30000,
+      "min": 1,
+      "max": 999984529,
+      "range": 999984528,
+      "sufficient_threshold": 499999999.5,
+      "passed": true
+    },
+    {
+      "field": "budget",
+      "count": 30000,
+      "min": 1,
+      "max": 1000000000,
+      "range": 999999999,
+      "sufficient_threshold": 499999999.5,
+      "passed": true
+    },
+    {
+      "field": "sum n",
+      "value": 30000,
+      "upper": 30000,
+      "passed": true
+    },
+    {
+      "field": "sum q",
+      "value": 30000,
+      "upper": 30000,
+      "passed": true
+    },
+    {
+      "field": "T",
+      "exception": "T=4 in relief first tier to reach sum n=64; otherwise T=1 to reach per-case and file total bounds simultaneously"
+    }
+  ],
+  "10": [
+    {
+      "field": "n",
+      "value": 30000,
+      "upper": 30000,
+      "passed": true
+    },
+    {
+      "field": "q",
+      "value": 30000,
+      "upper": 30000,
+      "passed": true
+    },
+    {
+      "field": "a",
+      "count": 30000,
+      "min": 1,
+      "max": 1000000000,
+      "range": 999999999,
+      "sufficient_threshold": 499999999.5,
+      "passed": true
+    },
+    {
+      "field": "budget",
+      "count": 30000,
+      "min": 1,
+      "max": 1000000000,
+      "range": 999999999,
+      "sufficient_threshold": 499999999.5,
+      "passed": true
+    },
+    {
+      "field": "sum n",
+      "value": 30000,
+      "upper": 30000,
+      "passed": true
+    },
+    {
+      "field": "sum q",
+      "value": 30000,
+      "upper": 30000,
+      "passed": true
+    },
+    {
+      "field": "T",
+      "exception": "T=4 in relief first tier to reach sum n=64; otherwise T=1 to reach per-case and file total bounds simultaneously"
+    }
+  ],
+  "11": [
+    {
+      "field": "n",
+      "value": 30000,
+      "upper": 30000,
+      "passed": true
+    },
+    {
+      "field": "q",
+      "value": 30000,
+      "upper": 30000,
+      "passed": true
+    },
+    {
+      "field": "a",
+      "count": 30000,
+      "min": 1,
+      "max": 999921960,
+      "range": 999921959,
+      "sufficient_threshold": 499999999.5,
+      "passed": true
+    },
+    {
+      "field": "budget",
+      "count": 30000,
+      "min": 1,
+      "max": 1000000000,
+      "range": 999999999,
+      "sufficient_threshold": 499999999.5,
+      "passed": true
+    },
+    {
+      "field": "sum n",
+      "value": 30000,
+      "upper": 30000,
+      "passed": true
+    },
+    {
+      "field": "sum q",
+      "value": 30000,
+      "upper": 30000,
+      "passed": true
+    },
+    {
+      "field": "T",
+      "exception": "T=4 in relief first tier to reach sum n=64; otherwise T=1 to reach per-case and file total bounds simultaneously"
+    }
+  ],
+  "12": [
+    {
+      "field": "n",
+      "value": 30000,
+      "upper": 30000,
+      "passed": true
+    },
+    {
+      "field": "q",
+      "value": 30000,
+      "upper": 30000,
+      "passed": true
+    },
+    {
+      "field": "a",
+      "count": 30000,
+      "min": 1,
+      "max": 1000000000,
+      "range": 999999999,
+      "sufficient_threshold": 499999999.5,
+      "passed": true
+    },
+    {
+      "field": "budget",
+      "count": 30000,
+      "min": 1,
+      "max": 1000000000,
+      "range": 999999999,
+      "sufficient_threshold": 499999999.5,
+      "passed": true
+    },
+    {
+      "field": "sum n",
+      "value": 30000,
+      "upper": 30000,
+      "passed": true
+    },
+    {
+      "field": "sum q",
+      "value": 30000,
+      "upper": 30000,
+      "passed": true
+    },
+    {
+      "field": "T",
+      "exception": "T=4 in relief first tier to reach sum n=64; otherwise T=1 to reach per-case and file total bounds simultaneously"
+    }
+  ],
+  "13": [
+    {
+      "field": "n",
+      "value": 30000,
+      "upper": 30000,
+      "passed": true
+    },
+    {
+      "field": "q",
+      "value": 30000,
+      "upper": 30000,
+      "passed": true
+    },
+    {
+      "field": "a",
+      "count": 30000,
+      "min": 1,
+      "max": 1000000000,
+      "range": 999999999,
+      "sufficient_threshold": 499999999.5,
+      "passed": true
+    },
+    {
+      "field": "budget",
+      "count": 30000,
+      "min": 1,
+      "max": 1000000000,
+      "range": 999999999,
+      "sufficient_threshold": 499999999.5,
+      "passed": true
+    },
+    {
+      "field": "sum n",
+      "value": 30000,
+      "upper": 30000,
+      "passed": true
+    },
+    {
+      "field": "sum q",
+      "value": 30000,
+      "upper": 30000,
+      "passed": true
+    },
+    {
+      "field": "T",
+      "exception": "T=4 in relief first tier to reach sum n=64; otherwise T=1 to reach per-case and file total bounds simultaneously"
+    }
+  ],
+  "14": [
+    {
+      "field": "n",
+      "value": 30000,
+      "upper": 30000,
+      "passed": true
+    },
+    {
+      "field": "q",
+      "value": 30000,
+      "upper": 30000,
+      "passed": true
+    },
+    {
+      "field": "a",
+      "count": 30000,
+      "min": 1,
+      "max": 1000000000,
+      "range": 999999999,
+      "sufficient_threshold": 499999999.5,
+      "passed": true
+    },
+    {
+      "field": "budget",
+      "count": 30000,
+      "min": 1,
+      "max": 1000000000,
+      "range": 999999999,
+      "sufficient_threshold": 499999999.5,
+      "passed": true
+    },
+    {
+      "field": "sum n",
+      "value": 30000,
+      "upper": 30000,
+      "passed": true
+    },
+    {
+      "field": "sum q",
+      "value": 30000,
+      "upper": 30000,
+      "passed": true
+    },
+    {
+      "field": "T",
+      "exception": "T=4 in relief first tier to reach sum n=64; otherwise T=1 to reach per-case and file total bounds simultaneously"
+    }
+  ],
+  "15": [
+    {
+      "field": "n",
+      "value": 300000,
+      "upper": 300000,
+      "passed": true
+    },
+    {
+      "field": "q",
+      "value": 300000,
+      "upper": 300000,
+      "passed": true
+    },
+    {
+      "field": "a",
+      "count": 300000,
+      "min": 1,
+      "max": 999998998,
+      "range": 999998997,
+      "sufficient_threshold": 499999999.5,
+      "passed": true
+    },
+    {
+      "field": "budget",
+      "count": 300000,
+      "min": 1,
+      "max": 1000000000,
+      "range": 999999999,
+      "sufficient_threshold": 499999999.5,
+      "passed": true
+    },
+    {
+      "field": "sum n",
+      "value": 300000,
+      "upper": 300000,
+      "passed": true
+    },
+    {
+      "field": "sum q",
+      "value": 300000,
+      "upper": 300000,
+      "passed": true
+    },
+    {
+      "field": "T",
+      "exception": "T=4 in relief first tier to reach sum n=64; otherwise T=1 to reach per-case and file total bounds simultaneously"
+    }
+  ],
+  "16": [
+    {
+      "field": "n",
+      "value": 300000,
+      "upper": 300000,
+      "passed": true
+    },
+    {
+      "field": "q",
+      "value": 300000,
+      "upper": 300000,
+      "passed": true
+    },
+    {
+      "field": "a",
+      "count": 300000,
+      "min": 1,
+      "max": 1000000000,
+      "range": 999999999,
+      "sufficient_threshold": 499999999.5,
+      "passed": true
+    },
+    {
+      "field": "budget",
+      "count": 300000,
+      "min": 1,
+      "max": 1000000000,
+      "range": 999999999,
+      "sufficient_threshold": 499999999.5,
+      "passed": true
+    },
+    {
+      "field": "sum n",
+      "value": 300000,
+      "upper": 300000,
+      "passed": true
+    },
+    {
+      "field": "sum q",
+      "value": 300000,
+      "upper": 300000,
+      "passed": true
+    },
+    {
+      "field": "T",
+      "exception": "T=4 in relief first tier to reach sum n=64; otherwise T=1 to reach per-case and file total bounds simultaneously"
+    }
+  ],
+  "17": [
+    {
+      "field": "n",
+      "value": 300000,
+      "upper": 300000,
+      "passed": true
+    },
+    {
+      "field": "q",
+      "value": 300000,
+      "upper": 300000,
+      "passed": true
+    },
+    {
+      "field": "a",
+      "count": 300000,
+      "min": 1,
+      "max": 999999350,
+      "range": 999999349,
+      "sufficient_threshold": 499999999.5,
+      "passed": true
+    },
+    {
+      "field": "budget",
+      "count": 300000,
+      "min": 1,
+      "max": 1000000000,
+      "range": 999999999,
+      "sufficient_threshold": 499999999.5,
+      "passed": true
+    },
+    {
+      "field": "sum n",
+      "value": 300000,
+      "upper": 300000,
+      "passed": true
+    },
+    {
+      "field": "sum q",
+      "value": 300000,
+      "upper": 300000,
+      "passed": true
+    },
+    {
+      "field": "T",
+      "exception": "T=4 in relief first tier to reach sum n=64; otherwise T=1 to reach per-case and file total bounds simultaneously"
+    }
+  ],
+  "18": [
+    {
+      "field": "n",
+      "value": 300000,
+      "upper": 300000,
+      "passed": true
+    },
+    {
+      "field": "q",
+      "value": 300000,
+      "upper": 300000,
+      "passed": true
+    },
+    {
+      "field": "a",
+      "count": 300000,
+      "min": 1,
+      "max": 1000000000,
+      "range": 999999999,
+      "sufficient_threshold": 499999999.5,
+      "passed": true
+    },
+    {
+      "field": "budget",
+      "count": 300000,
+      "min": 1,
+      "max": 1000000000,
+      "range": 999999999,
+      "sufficient_threshold": 499999999.5,
+      "passed": true
+    },
+    {
+      "field": "sum n",
+      "value": 300000,
+      "upper": 300000,
+      "passed": true
+    },
+    {
+      "field": "sum q",
+      "value": 300000,
+      "upper": 300000,
+      "passed": true
+    },
+    {
+      "field": "T",
+      "exception": "T=4 in relief first tier to reach sum n=64; otherwise T=1 to reach per-case and file total bounds simultaneously"
+    }
+  ],
+  "19": [
+    {
+      "field": "n",
+      "value": 300000,
+      "upper": 300000,
+      "passed": true
+    },
+    {
+      "field": "q",
+      "value": 300000,
+      "upper": 300000,
+      "passed": true
+    },
+    {
+      "field": "a",
+      "count": 300000,
+      "min": 1,
+      "max": 1000000000,
+      "range": 999999999,
+      "sufficient_threshold": 499999999.5,
+      "passed": true
+    },
+    {
+      "field": "budget",
+      "count": 300000,
+      "min": 1,
+      "max": 1000000000,
+      "range": 999999999,
+      "sufficient_threshold": 499999999.5,
+      "passed": true
+    },
+    {
+      "field": "sum n",
+      "value": 300000,
+      "upper": 300000,
+      "passed": true
+    },
+    {
+      "field": "sum q",
+      "value": 300000,
+      "upper": 300000,
+      "passed": true
+    },
+    {
+      "field": "T",
+      "exception": "T=4 in relief first tier to reach sum n=64; otherwise T=1 to reach per-case and file total bounds simultaneously"
+    }
+  ],
+  "20": [
+    {
+      "field": "n",
+      "value": 300000,
+      "upper": 300000,
+      "passed": true
+    },
+    {
+      "field": "q",
+      "value": 300000,
+      "upper": 300000,
+      "passed": true
+    },
+    {
+      "field": "a",
+      "count": 300000,
+      "min": 1,
+      "max": 1000000000,
+      "range": 999999999,
+      "sufficient_threshold": 499999999.5,
+      "passed": true
+    },
+    {
+      "field": "budget",
+      "count": 300000,
+      "min": 1,
+      "max": 1000000000,
+      "range": 999999999,
+      "sufficient_threshold": 499999999.5,
+      "passed": true
+    },
+    {
+      "field": "sum n",
+      "value": 300000,
+      "upper": 300000,
+      "passed": true
+    },
+    {
+      "field": "sum q",
+      "value": 300000,
+      "upper": 300000,
+      "passed": true
+    },
+    {
+      "field": "T",
+      "exception": "T=4 in relief first tier to reach sum n=64; otherwise T=1 to reach per-case and file total bounds simultaneously"
+    }
+  ],
+  "sample3": [
+    {
+      "field": "n",
+      "value": 30000,
+      "upper": 30000,
+      "passed": true
+    },
+    {
+      "field": "q",
+      "value": 30000,
+      "upper": 30000,
+      "passed": true
+    },
+    {
+      "field": "a",
+      "count": 30000,
+      "min": 1,
+      "max": 1000000000,
+      "range": 999999999,
+      "sufficient_threshold": 499999999.5,
+      "passed": true
+    },
+    {
+      "field": "budget",
+      "count": 30000,
+      "min": 1,
+      "max": 1000000000,
+      "range": 999999999,
+      "sufficient_threshold": 499999999.5,
+      "passed": true
+    },
+    {
+      "field": "sum n",
+      "value": 30000,
+      "upper": 30000,
+      "passed": true
+    },
+    {
+      "field": "sum q",
+      "value": 30000,
+      "upper": 30000,
+      "passed": true
+    },
+    {
+      "field": "T",
+      "exception": "T=4 in relief first tier to reach sum n=64; otherwise T=1 to reach per-case and file total bounds simultaneously"
+    }
+  ],
+  "exceptions": {
+    "statement_samples": [
+      "sample1.in",
+      "sample2.in"
+    ],
+    "reason": "Original explanatory/boundary samples explicitly exempt; supplemental large sample audited.",
+    "stress": "Small independent correctness cases explicitly exempt.",
+    "structural_fields": "Graph endpoints and operation type are constrained structural/categorical fields; their construction follows connectivity and operation coverage, not independent uniform-value sampling."
+  }
+}

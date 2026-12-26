@@ -1,0 +1,11 @@
+{
+  "seed": 20261215,
+  "cases": 150,
+  "programs": [
+    "blocks_scan",
+    "blocks_lookup",
+    "blocks",
+    "blocks_plain"
+  ],
+  "result": "passed"
+}

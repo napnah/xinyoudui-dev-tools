@@ -1,4 +1,4 @@
 interface:
-  display_name: "OI 分档题解写作"
-  short_description: "按部分分到满分算法编写证明完整的题解"
-  default_prompt: "Use $oi-editorial-writing to write a subtask-oriented OI editorial with proofs."
+  display_name: "OI 双版本题解写作"
+  short_description: "先完成含证明与分档分析的原版题解，再按不同解法提炼简化版"
+  default_prompt: "使用 $oi-editorial-writing，先完成原版题解，再编写只包含做法与简要复杂度分析的简化版题解。"

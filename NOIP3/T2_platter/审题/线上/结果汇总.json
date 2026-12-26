@@ -1,0 +1,1737 @@
+{
+  "data_manifest": "../上传包清单.json",
+  "records": [
+    {
+      "label": "count-dp",
+      "program": "platter_count.cpp",
+      "program_sha256": "031bed87dac9c4ee35706aab85e90d26ebec9784b88d8c9a175fc90e49ed488b",
+      "submission_ids": [
+        "416400"
+      ],
+      "score": 40,
+      "passed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "max_ms": 150,
+      "max_kb": 15428,
+      "cases": [
+        {
+          "point": 1,
+          "ms": 0,
+          "kb": 3456,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 2,
+          "ms": 0,
+          "kb": 3500,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 3,
+          "ms": 0,
+          "kb": 3316,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 4,
+          "ms": 0,
+          "kb": 3316,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 5,
+          "ms": 150,
+          "kb": 15368,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 6,
+          "ms": 149,
+          "kb": 15336,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 7,
+          "ms": 147,
+          "kb": 15360,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 8,
+          "ms": 150,
+          "kb": 15428,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 9,
+          "ms": -1,
+          "kb": -1,
+          "points": 0,
+          "status": "Time Limit Exceeded"
+        },
+        {
+          "point": 10,
+          "ms": -1,
+          "kb": -1,
+          "points": 0,
+          "status": "Time Limit Exceeded"
+        },
+        {
+          "point": 11,
+          "ms": -1,
+          "kb": -1,
+          "points": 0,
+          "status": "Time Limit Exceeded"
+        },
+        {
+          "point": 12,
+          "ms": -1,
+          "kb": -1,
+          "points": 0,
+          "status": "Time Limit Exceeded"
+        },
+        {
+          "point": 13,
+          "ms": -1,
+          "kb": -1,
+          "points": 0,
+          "status": "Time Limit Exceeded"
+        },
+        {
+          "point": 14,
+          "ms": -1,
+          "kb": -1,
+          "points": 0,
+          "status": "Time Limit Exceeded"
+        },
+        {
+          "point": 15,
+          "ms": -1,
+          "kb": -1,
+          "points": 0,
+          "status": "Time Limit Exceeded"
+        },
+        {
+          "point": 16,
+          "ms": -1,
+          "kb": -1,
+          "points": 0,
+          "status": "Time Limit Exceeded"
+        },
+        {
+          "point": 17,
+          "ms": -1,
+          "kb": -1,
+          "points": 0,
+          "status": "Time Limit Exceeded"
+        },
+        {
+          "point": 18,
+          "ms": -1,
+          "kb": -1,
+          "points": 0,
+          "status": "Time Limit Exceeded"
+        },
+        {
+          "point": 19,
+          "ms": -1,
+          "kb": -1,
+          "points": 0,
+          "status": "Time Limit Exceeded"
+        },
+        {
+          "point": 20,
+          "ms": -1,
+          "kb": -1,
+          "points": 0,
+          "status": "Time Limit Exceeded"
+        }
+      ],
+      "evidence": "count-dp.txt",
+      "sha256": "f5a2b01436a84f6dda88334b4ae7ab8ca5c1926fcbaa6f981f3697321efc3373"
+    },
+    {
+      "label": "difference-naive",
+      "program": "platter_reference.cpp",
+      "program_sha256": "7514736025359008972e514da97b78467328165bead11e90173bce9ea81054a2",
+      "submission_ids": [
+        "416403"
+      ],
+      "score": 80,
+      "passed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "max_ms": 97,
+      "max_kb": 11572,
+      "cases": [
+        {
+          "point": 1,
+          "ms": 0,
+          "kb": 3304,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 2,
+          "ms": 0,
+          "kb": 3308,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 3,
+          "ms": 0,
+          "kb": 3388,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 4,
+          "ms": 0,
+          "kb": 3300,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 5,
+          "ms": 0,
+          "kb": 3328,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 6,
+          "ms": 0,
+          "kb": 3408,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 7,
+          "ms": 1,
+          "kb": 3484,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 8,
+          "ms": 1,
+          "kb": 3416,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 9,
+          "ms": 4,
+          "kb": 3820,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 10,
+          "ms": 5,
+          "kb": 3856,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 11,
+          "ms": 3,
+          "kb": 3744,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 12,
+          "ms": 3,
+          "kb": 3832,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 13,
+          "ms": 97,
+          "kb": 11460,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 14,
+          "ms": 96,
+          "kb": 11536,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 15,
+          "ms": 95,
+          "kb": 11560,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 16,
+          "ms": 97,
+          "kb": 11572,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 17,
+          "ms": -1,
+          "kb": -1,
+          "points": 0,
+          "status": "Time Limit Exceeded"
+        },
+        {
+          "point": 18,
+          "ms": -1,
+          "kb": -1,
+          "points": 0,
+          "status": "Time Limit Exceeded"
+        },
+        {
+          "point": 19,
+          "ms": -1,
+          "kb": -1,
+          "points": 0,
+          "status": "Time Limit Exceeded"
+        },
+        {
+          "point": 20,
+          "ms": -1,
+          "kb": -1,
+          "points": 0,
+          "status": "Time Limit Exceeded"
+        }
+      ],
+      "evidence": "difference-naive.txt",
+      "sha256": "11d66b4778adcbc5e75ba4bfa976c364001560f132cdb975d23e2b2acf8bd141"
+    },
+    {
+      "label": "enumeration",
+      "program": "platter_enum.cpp",
+      "program_sha256": "63f505c24e380dd44d80d5de54b12764bf7d26703726178acdcdadbed06a5b89",
+      "submission_ids": [
+        "416388"
+      ],
+      "score": 20,
+      "passed": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "max_ms": 1,
+      "max_kb": 3452,
+      "cases": [
+        {
+          "point": 1,
+          "ms": 0,
+          "kb": 3452,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 2,
+          "ms": 0,
+          "kb": 3336,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 3,
+          "ms": 1,
+          "kb": 3340,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 4,
+          "ms": 0,
+          "kb": 3452,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 5,
+          "ms": -1,
+          "kb": -1,
+          "points": 0,
+          "status": "Time Limit Exceeded"
+        },
+        {
+          "point": 6,
+          "ms": -1,
+          "kb": -1,
+          "points": 0,
+          "status": "Time Limit Exceeded"
+        },
+        {
+          "point": 7,
+          "ms": -1,
+          "kb": -1,
+          "points": 0,
+          "status": "Time Limit Exceeded"
+        },
+        {
+          "point": 8,
+          "ms": -1,
+          "kb": -1,
+          "points": 0,
+          "status": "Time Limit Exceeded"
+        },
+        {
+          "point": 9,
+          "ms": -1,
+          "kb": -1,
+          "points": 0,
+          "status": "Time Limit Exceeded"
+        },
+        {
+          "point": 10,
+          "ms": -1,
+          "kb": -1,
+          "points": 0,
+          "status": "Time Limit Exceeded"
+        },
+        {
+          "point": 11,
+          "ms": -1,
+          "kb": -1,
+          "points": 0,
+          "status": "Time Limit Exceeded"
+        },
+        {
+          "point": 12,
+          "ms": -1,
+          "kb": -1,
+          "points": 0,
+          "status": "Time Limit Exceeded"
+        },
+        {
+          "point": 13,
+          "ms": -1,
+          "kb": -1,
+          "points": 0,
+          "status": "Time Limit Exceeded"
+        },
+        {
+          "point": 14,
+          "ms": -1,
+          "kb": -1,
+          "points": 0,
+          "status": "Time Limit Exceeded"
+        },
+        {
+          "point": 15,
+          "ms": -1,
+          "kb": -1,
+          "points": 0,
+          "status": "Time Limit Exceeded"
+        },
+        {
+          "point": 16,
+          "ms": -1,
+          "kb": -1,
+          "points": 0,
+          "status": "Time Limit Exceeded"
+        },
+        {
+          "point": 17,
+          "ms": -1,
+          "kb": -1,
+          "points": 0,
+          "status": "Time Limit Exceeded"
+        },
+        {
+          "point": 18,
+          "ms": -1,
+          "kb": -1,
+          "points": 0,
+          "status": "Time Limit Exceeded"
+        },
+        {
+          "point": 19,
+          "ms": -1,
+          "kb": -1,
+          "points": 0,
+          "status": "Time Limit Exceeded"
+        },
+        {
+          "point": 20,
+          "ms": -1,
+          "kb": -1,
+          "points": 0,
+          "status": "Time Limit Exceeded"
+        }
+      ],
+      "evidence": "enumeration.txt",
+      "sha256": "6208260a1441eb42aaa641b82f8ffb6fffafb5d788fed43bef53922412a81224"
+    },
+    {
+      "label": "split",
+      "program": "platter_split.cpp",
+      "program_sha256": "5cf77887a83a023656f7e958175a5c1561258eb6c0764b08e1d564611b0533ff",
+      "submission_ids": [
+        "416404"
+      ],
+      "score": 100,
+      "passed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "max_ms": 312,
+      "max_kb": 73248,
+      "cases": [
+        {
+          "point": 1,
+          "ms": 0,
+          "kb": 3324,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 2,
+          "ms": 0,
+          "kb": 3244,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 3,
+          "ms": 0,
+          "kb": 3236,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 4,
+          "ms": 0,
+          "kb": 3240,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 5,
+          "ms": 1,
+          "kb": 3492,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 6,
+          "ms": 0,
+          "kb": 3496,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 7,
+          "ms": 1,
+          "kb": 3396,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 8,
+          "ms": 0,
+          "kb": 3400,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 9,
+          "ms": 2,
+          "kb": 3816,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 10,
+          "ms": 2,
+          "kb": 3736,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 11,
+          "ms": 1,
+          "kb": 3712,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 12,
+          "ms": 2,
+          "kb": 3744,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 13,
+          "ms": 34,
+          "kb": 20036,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 14,
+          "ms": 32,
+          "kb": 20124,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 15,
+          "ms": 31,
+          "kb": 20152,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 16,
+          "ms": 34,
+          "kb": 20112,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 17,
+          "ms": 305,
+          "kb": 73176,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 18,
+          "ms": 312,
+          "kb": 72648,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 19,
+          "ms": 306,
+          "kb": 73248,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 20,
+          "ms": 310,
+          "kb": 72380,
+          "points": 5,
+          "status": "Accepted"
+        }
+      ],
+      "evidence": "split.txt",
+      "sha256": "1cf974d87725431335d27662f577599809db69cdd46bb23fd46e4b666d079121"
+    },
+    {
+      "label": "std-1",
+      "program": "platter.cpp",
+      "program_sha256": "90ddd99fca00cce87ad5997875e7fb443014099f3eacbd882746d4cb4a165429",
+      "submission_ids": [
+        "416324"
+      ],
+      "score": 100,
+      "passed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "max_ms": 85,
+      "max_kb": 68208,
+      "cases": [
+        {
+          "point": 1,
+          "ms": 0,
+          "kb": 3332,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 2,
+          "ms": 0,
+          "kb": 3420,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 3,
+          "ms": 0,
+          "kb": 3276,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 4,
+          "ms": 0,
+          "kb": 3424,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 5,
+          "ms": 0,
+          "kb": 3396,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 6,
+          "ms": 0,
+          "kb": 3448,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 7,
+          "ms": 0,
+          "kb": 3588,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 8,
+          "ms": 0,
+          "kb": 3436,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 9,
+          "ms": 1,
+          "kb": 3464,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 10,
+          "ms": 0,
+          "kb": 3540,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 11,
+          "ms": 0,
+          "kb": 3652,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 12,
+          "ms": 1,
+          "kb": 3420,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 13,
+          "ms": 10,
+          "kb": 11348,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 14,
+          "ms": 12,
+          "kb": 11352,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 15,
+          "ms": 9,
+          "kb": 11268,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 16,
+          "ms": 12,
+          "kb": 11420,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 17,
+          "ms": 79,
+          "kb": 68156,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 18,
+          "ms": 85,
+          "kb": 68028,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 19,
+          "ms": 81,
+          "kb": 68208,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 20,
+          "ms": 85,
+          "kb": 68112,
+          "points": 5,
+          "status": "Accepted"
+        }
+      ],
+      "evidence": "std-1.txt",
+      "sha256": "9d51d7180466bb11d8a421aa55d89fede196062825f81050b45336384f29242c"
+    },
+    {
+      "label": "std-final-1",
+      "program": "platter.cpp",
+      "program_sha256": "90ddd99fca00cce87ad5997875e7fb443014099f3eacbd882746d4cb4a165429",
+      "submission_ids": [
+        "416325"
+      ],
+      "score": 100,
+      "passed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "max_ms": 78,
+      "max_kb": 68256,
+      "cases": [
+        {
+          "point": 1,
+          "ms": 0,
+          "kb": 3344,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 2,
+          "ms": 0,
+          "kb": 3288,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 3,
+          "ms": 0,
+          "kb": 3288,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 4,
+          "ms": 0,
+          "kb": 3288,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 5,
+          "ms": 0,
+          "kb": 3436,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 6,
+          "ms": 0,
+          "kb": 3484,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 7,
+          "ms": 0,
+          "kb": 3400,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 8,
+          "ms": 0,
+          "kb": 3452,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 9,
+          "ms": 0,
+          "kb": 3484,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 10,
+          "ms": 1,
+          "kb": 3500,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 11,
+          "ms": 1,
+          "kb": 3636,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 12,
+          "ms": 0,
+          "kb": 3472,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 13,
+          "ms": 11,
+          "kb": 11432,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 14,
+          "ms": 8,
+          "kb": 11352,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 15,
+          "ms": 9,
+          "kb": 11432,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 16,
+          "ms": 10,
+          "kb": 11328,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 17,
+          "ms": 78,
+          "kb": 68176,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 18,
+          "ms": 77,
+          "kb": 68204,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 19,
+          "ms": 76,
+          "kb": 68200,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 20,
+          "ms": 75,
+          "kb": 68256,
+          "points": 5,
+          "status": "Accepted"
+        }
+      ],
+      "evidence": "std-final-1.txt",
+      "sha256": "ca1a04cc5e076f6f9c1bd830e9411a92b3e94667196a39b68e82a1f36beb309b"
+    },
+    {
+      "label": "std-final-2",
+      "program": "platter.cpp",
+      "program_sha256": "90ddd99fca00cce87ad5997875e7fb443014099f3eacbd882746d4cb4a165429",
+      "submission_ids": [
+        "416331"
+      ],
+      "score": 100,
+      "passed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "max_ms": 71,
+      "max_kb": 68232,
+      "cases": [
+        {
+          "point": 1,
+          "ms": 0,
+          "kb": 3324,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 2,
+          "ms": 0,
+          "kb": 3440,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 3,
+          "ms": 0,
+          "kb": 3404,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 4,
+          "ms": 0,
+          "kb": 3404,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 5,
+          "ms": 0,
+          "kb": 3316,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 6,
+          "ms": 0,
+          "kb": 3380,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 7,
+          "ms": 0,
+          "kb": 3604,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 8,
+          "ms": 0,
+          "kb": 3508,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 9,
+          "ms": 0,
+          "kb": 3452,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 10,
+          "ms": 0,
+          "kb": 3616,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 11,
+          "ms": 1,
+          "kb": 3480,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 12,
+          "ms": 1,
+          "kb": 3464,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 13,
+          "ms": 10,
+          "kb": 11260,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 14,
+          "ms": 9,
+          "kb": 11504,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 15,
+          "ms": 10,
+          "kb": 11508,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 16,
+          "ms": 9,
+          "kb": 11404,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 17,
+          "ms": 71,
+          "kb": 68016,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 18,
+          "ms": 67,
+          "kb": 68232,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 19,
+          "ms": 69,
+          "kb": 68100,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 20,
+          "ms": 67,
+          "kb": 68072,
+          "points": 5,
+          "status": "Accepted"
+        }
+      ],
+      "evidence": "std-final-2.txt",
+      "sha256": "a0ede1397c61c3d3937b7cc2f1799fb3281581e3dc16fa1bbf0a948d898e333b"
+    },
+    {
+      "label": "std-final-3",
+      "program": "platter.cpp",
+      "program_sha256": "90ddd99fca00cce87ad5997875e7fb443014099f3eacbd882746d4cb4a165429",
+      "submission_ids": [
+        "416332"
+      ],
+      "score": 100,
+      "passed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "max_ms": 72,
+      "max_kb": 68152,
+      "cases": [
+        {
+          "point": 1,
+          "ms": 0,
+          "kb": 3364,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 2,
+          "ms": 0,
+          "kb": 3432,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 3,
+          "ms": 0,
+          "kb": 3364,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 4,
+          "ms": 0,
+          "kb": 3512,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 5,
+          "ms": 0,
+          "kb": 3372,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 6,
+          "ms": 0,
+          "kb": 3360,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 7,
+          "ms": 0,
+          "kb": 3364,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 8,
+          "ms": 0,
+          "kb": 3468,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 9,
+          "ms": 1,
+          "kb": 3488,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 10,
+          "ms": 0,
+          "kb": 3480,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 11,
+          "ms": 1,
+          "kb": 3600,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 12,
+          "ms": 0,
+          "kb": 3480,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 13,
+          "ms": 9,
+          "kb": 11368,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 14,
+          "ms": 7,
+          "kb": 11328,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 15,
+          "ms": 8,
+          "kb": 11516,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 16,
+          "ms": 10,
+          "kb": 11400,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 17,
+          "ms": 72,
+          "kb": 68064,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 18,
+          "ms": 71,
+          "kb": 68152,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 19,
+          "ms": 71,
+          "kb": 68060,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 20,
+          "ms": 71,
+          "kb": 68084,
+          "points": 5,
+          "status": "Accepted"
+        }
+      ],
+      "evidence": "std-final-3.txt",
+      "sha256": "9cd14e14b7cae1730c9616f29eaa5fc1bc2b4e0a424ce4ea31f35d53ac8857c7"
+    },
+    {
+      "label": "std-restored-final",
+      "program": "platter.cpp",
+      "program_sha256": "90ddd99fca00cce87ad5997875e7fb443014099f3eacbd882746d4cb4a165429",
+      "submission_ids": [
+        "416406"
+      ],
+      "score": 100,
+      "passed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "max_ms": 78,
+      "max_kb": 68236,
+      "cases": [
+        {
+          "point": 1,
+          "ms": 0,
+          "kb": 3268,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 2,
+          "ms": 0,
+          "kb": 3308,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 3,
+          "ms": 0,
+          "kb": 3476,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 4,
+          "ms": 0,
+          "kb": 3248,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 5,
+          "ms": 0,
+          "kb": 3432,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 6,
+          "ms": 0,
+          "kb": 3424,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 7,
+          "ms": 0,
+          "kb": 3316,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 8,
+          "ms": 0,
+          "kb": 3412,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 9,
+          "ms": 1,
+          "kb": 3452,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 10,
+          "ms": 1,
+          "kb": 3444,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 11,
+          "ms": 0,
+          "kb": 3440,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 12,
+          "ms": 0,
+          "kb": 3500,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 13,
+          "ms": 11,
+          "kb": 11384,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 14,
+          "ms": 9,
+          "kb": 11236,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 15,
+          "ms": 9,
+          "kb": 11284,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 16,
+          "ms": 9,
+          "kb": 11324,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 17,
+          "ms": 70,
+          "kb": 68084,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 18,
+          "ms": 74,
+          "kb": 68060,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 19,
+          "ms": 74,
+          "kb": 68160,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 20,
+          "ms": 78,
+          "kb": 68236,
+          "points": 5,
+          "status": "Accepted"
+        }
+      ],
+      "evidence": "std-restored-final.txt",
+      "sha256": "b404d4f4b666a3908eb7c05c473f61939ce4b2b04906488798eb6eec308c4fd5"
+    },
+    {
+      "label": "window-dp",
+      "program": "platter_window.cpp",
+      "program_sha256": "7b50edafa91493d34e1713f8891c87d951da4dc130af5d21daaf80f96d2342b4",
+      "submission_ids": [
+        "416402"
+      ],
+      "score": 60,
+      "passed": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "max_ms": 315,
+      "max_kb": 96676,
+      "cases": [
+        {
+          "point": 1,
+          "ms": 0,
+          "kb": 3428,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 2,
+          "ms": 0,
+          "kb": 3288,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 3,
+          "ms": 0,
+          "kb": 3276,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 4,
+          "ms": 0,
+          "kb": 3540,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 5,
+          "ms": 30,
+          "kb": 15340,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 6,
+          "ms": 28,
+          "kb": 15224,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 7,
+          "ms": 29,
+          "kb": 15304,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 8,
+          "ms": 27,
+          "kb": 15408,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 9,
+          "ms": 302,
+          "kb": 96676,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 10,
+          "ms": 311,
+          "kb": 96328,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 11,
+          "ms": 315,
+          "kb": 96444,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 12,
+          "ms": 310,
+          "kb": 96356,
+          "points": 5,
+          "status": "Accepted"
+        },
+        {
+          "point": 13,
+          "ms": -1,
+          "kb": -1,
+          "points": 0,
+          "status": "Time Limit Exceeded"
+        },
+        {
+          "point": 14,
+          "ms": -1,
+          "kb": -1,
+          "points": 0,
+          "status": "Time Limit Exceeded"
+        },
+        {
+          "point": 15,
+          "ms": -1,
+          "kb": -1,
+          "points": 0,
+          "status": "Time Limit Exceeded"
+        },
+        {
+          "point": 16,
+          "ms": -1,
+          "kb": -1,
+          "points": 0,
+          "status": "Time Limit Exceeded"
+        },
+        {
+          "point": 17,
+          "ms": -1,
+          "kb": -1,
+          "points": 0,
+          "status": "Time Limit Exceeded"
+        },
+        {
+          "point": 18,
+          "ms": -1,
+          "kb": -1,
+          "points": 0,
+          "status": "Time Limit Exceeded"
+        },
+        {
+          "point": 19,
+          "ms": -1,
+          "kb": -1,
+          "points": 0,
+          "status": "Time Limit Exceeded"
+        },
+        {
+          "point": 20,
+          "ms": -1,
+          "kb": -1,
+          "points": 0,
+          "status": "Time Limit Exceeded"
+        }
+      ],
+      "evidence": "window-dp.txt",
+      "sha256": "7cc4029e2f82bb612daf071430470d4281588f6fe3b4a958917f327513327403"
+    }
+  ],
+  "source": "平台验题页与提交列表的可见逐点结果",
+  "submission_id_note": "通过完整逐点结果匹配提交列表详情；见提交编号.json。"
+}

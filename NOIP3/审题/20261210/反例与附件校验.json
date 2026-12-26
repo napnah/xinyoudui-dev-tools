@@ -1,0 +1,166 @@
+{
+  "lantern": [
+    {
+      "point": 1,
+      "wrong_passed": false
+    },
+    {
+      "point": 2,
+      "wrong_passed": false
+    },
+    {
+      "point": 3,
+      "wrong_passed": false
+    },
+    {
+      "point": 4,
+      "wrong_passed": false
+    },
+    {
+      "point": 5,
+      "wrong_passed": false
+    },
+    {
+      "point": 6,
+      "wrong_passed": false
+    },
+    {
+      "point": 7,
+      "wrong_passed": false
+    },
+    {
+      "point": 8,
+      "wrong_passed": false
+    },
+    {
+      "point": 9,
+      "wrong_passed": false
+    },
+    {
+      "point": 10,
+      "wrong_passed": false
+    },
+    {
+      "point": 11,
+      "wrong_passed": false
+    },
+    {
+      "point": 12,
+      "wrong_passed": false
+    },
+    {
+      "point": 13,
+      "wrong_passed": false
+    },
+    {
+      "point": 14,
+      "wrong_passed": false
+    },
+    {
+      "point": 15,
+      "wrong_passed": false
+    },
+    {
+      "point": 16,
+      "wrong_passed": false
+    },
+    {
+      "point": 17,
+      "wrong_passed": false
+    },
+    {
+      "point": 18,
+      "wrong_passed": false
+    },
+    {
+      "point": 19,
+      "wrong_passed": false
+    },
+    {
+      "point": 20,
+      "wrong_passed": false
+    }
+  ],
+  "relief": [
+    {
+      "point": 1,
+      "wrong_passed": false
+    },
+    {
+      "point": 2,
+      "wrong_passed": false
+    },
+    {
+      "point": 3,
+      "wrong_passed": false
+    },
+    {
+      "point": 4,
+      "wrong_passed": false
+    },
+    {
+      "point": 5,
+      "wrong_passed": false
+    },
+    {
+      "point": 6,
+      "wrong_passed": false
+    },
+    {
+      "point": 7,
+      "wrong_passed": false
+    },
+    {
+      "point": 8,
+      "wrong_passed": false
+    },
+    {
+      "point": 9,
+      "wrong_passed": false
+    },
+    {
+      "point": 10,
+      "wrong_passed": false
+    },
+    {
+      "point": 11,
+      "wrong_passed": true
+    },
+    {
+      "point": 12,
+      "wrong_passed": false
+    },
+    {
+      "point": 13,
+      "wrong_passed": true
+    },
+    {
+      "point": 14,
+      "wrong_passed": false
+    },
+    {
+      "point": 15,
+      "wrong_passed": true
+    },
+    {
+      "point": 16,
+      "wrong_passed": true
+    },
+    {
+      "point": 17,
+      "wrong_passed": false
+    },
+    {
+      "point": 18,
+      "wrong_passed": false
+    },
+    {
+      "point": 19,
+      "wrong_passed": false
+    },
+    {
+      "point": 20,
+      "wrong_passed": false
+    }
+  ]
+}

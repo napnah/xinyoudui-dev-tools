@@ -1,0 +1,9 @@
+{
+  "seed": 20261205,
+  "cases": 300,
+  "programs": [
+    "platter",
+    "reference"
+  ],
+  "result": "passed"
+}

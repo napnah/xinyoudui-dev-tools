@@ -1,0 +1,432 @@
+{
+  "1": [
+    {
+      "field": "n",
+      "value": 8,
+      "upper": 8,
+      "passed": true
+    },
+    {
+      "field": "k",
+      "value": 4,
+      "upper": 4,
+      "passed": true
+    },
+    {
+      "field": "p",
+      "value": 998244353,
+      "upper": 1000000009,
+      "passed": true
+    }
+  ],
+  "2": [
+    {
+      "field": "n",
+      "value": 8,
+      "upper": 8,
+      "passed": true
+    },
+    {
+      "field": "k",
+      "value": 4,
+      "upper": 4,
+      "passed": true
+    },
+    {
+      "field": "p",
+      "value": 1000000007,
+      "upper": 1000000009,
+      "passed": true
+    }
+  ],
+  "3": [
+    {
+      "field": "n",
+      "value": 8,
+      "upper": 8,
+      "passed": true
+    },
+    {
+      "field": "k",
+      "value": 4,
+      "upper": 4,
+      "passed": true
+    },
+    {
+      "field": "p",
+      "value": 1000000009,
+      "upper": 1000000009,
+      "passed": true
+    }
+  ],
+  "4": [
+    {
+      "field": "n",
+      "value": 8,
+      "upper": 8,
+      "passed": true
+    },
+    {
+      "field": "k",
+      "value": 4,
+      "upper": 4,
+      "passed": true
+    },
+    {
+      "field": "p",
+      "value": 999999937,
+      "upper": 1000000009,
+      "passed": true
+    }
+  ],
+  "5": [
+    {
+      "field": "n",
+      "value": 20,
+      "upper": 20,
+      "passed": true
+    },
+    {
+      "field": "k",
+      "value": 20,
+      "upper": 20,
+      "passed": true
+    },
+    {
+      "field": "p",
+      "value": 998244353,
+      "upper": 1000000009,
+      "passed": true
+    }
+  ],
+  "6": [
+    {
+      "field": "n",
+      "value": 20,
+      "upper": 20,
+      "passed": true
+    },
+    {
+      "field": "k",
+      "value": 20,
+      "upper": 20,
+      "passed": true
+    },
+    {
+      "field": "p",
+      "value": 1000000007,
+      "upper": 1000000009,
+      "passed": true
+    }
+  ],
+  "7": [
+    {
+      "field": "n",
+      "value": 20,
+      "upper": 20,
+      "passed": true
+    },
+    {
+      "field": "k",
+      "value": 20,
+      "upper": 20,
+      "passed": true
+    },
+    {
+      "field": "p",
+      "value": 1000000009,
+      "upper": 1000000009,
+      "passed": true
+    }
+  ],
+  "8": [
+    {
+      "field": "n",
+      "value": 20,
+      "upper": 20,
+      "passed": true
+    },
+    {
+      "field": "k",
+      "value": 20,
+      "upper": 20,
+      "passed": true
+    },
+    {
+      "field": "p",
+      "value": 999999937,
+      "upper": 1000000009,
+      "passed": true
+    }
+  ],
+  "9": [
+    {
+      "field": "n",
+      "value": 30,
+      "upper": 30,
+      "passed": true
+    },
+    {
+      "field": "k",
+      "value": 30,
+      "upper": 30,
+      "passed": true
+    },
+    {
+      "field": "p",
+      "value": 998244353,
+      "upper": 1000000009,
+      "passed": true
+    }
+  ],
+  "10": [
+    {
+      "field": "n",
+      "value": 30,
+      "upper": 30,
+      "passed": true
+    },
+    {
+      "field": "k",
+      "value": 30,
+      "upper": 30,
+      "passed": true
+    },
+    {
+      "field": "p",
+      "value": 1000000007,
+      "upper": 1000000009,
+      "passed": true
+    }
+  ],
+  "11": [
+    {
+      "field": "n",
+      "value": 30,
+      "upper": 30,
+      "passed": true
+    },
+    {
+      "field": "k",
+      "value": 30,
+      "upper": 30,
+      "passed": true
+    },
+    {
+      "field": "p",
+      "value": 1000000009,
+      "upper": 1000000009,
+      "passed": true
+    }
+  ],
+  "12": [
+    {
+      "field": "n",
+      "value": 30,
+      "upper": 30,
+      "passed": true
+    },
+    {
+      "field": "k",
+      "value": 30,
+      "upper": 30,
+      "passed": true
+    },
+    {
+      "field": "p",
+      "value": 999999937,
+      "upper": 1000000009,
+      "passed": true
+    }
+  ],
+  "13": [
+    {
+      "field": "n",
+      "value": 60,
+      "upper": 60,
+      "passed": true
+    },
+    {
+      "field": "k",
+      "value": 60,
+      "upper": 60,
+      "passed": true
+    },
+    {
+      "field": "p",
+      "value": 998244353,
+      "upper": 1000000009,
+      "passed": true
+    }
+  ],
+  "14": [
+    {
+      "field": "n",
+      "value": 60,
+      "upper": 60,
+      "passed": true
+    },
+    {
+      "field": "k",
+      "value": 60,
+      "upper": 60,
+      "passed": true
+    },
+    {
+      "field": "p",
+      "value": 1000000007,
+      "upper": 1000000009,
+      "passed": true
+    }
+  ],
+  "15": [
+    {
+      "field": "n",
+      "value": 60,
+      "upper": 60,
+      "passed": true
+    },
+    {
+      "field": "k",
+      "value": 60,
+      "upper": 60,
+      "passed": true
+    },
+    {
+      "field": "p",
+      "value": 1000000009,
+      "upper": 1000000009,
+      "passed": true
+    }
+  ],
+  "16": [
+    {
+      "field": "n",
+      "value": 60,
+      "upper": 60,
+      "passed": true
+    },
+    {
+      "field": "k",
+      "value": 60,
+      "upper": 60,
+      "passed": true
+    },
+    {
+      "field": "p",
+      "value": 999999937,
+      "upper": 1000000009,
+      "passed": true
+    }
+  ],
+  "17": [
+    {
+      "field": "n",
+      "value": 100,
+      "upper": 100,
+      "passed": true
+    },
+    {
+      "field": "k",
+      "value": 100,
+      "upper": 100,
+      "passed": true
+    },
+    {
+      "field": "p",
+      "value": 998244353,
+      "upper": 1000000009,
+      "passed": true
+    }
+  ],
+  "18": [
+    {
+      "field": "n",
+      "value": 100,
+      "upper": 100,
+      "passed": true
+    },
+    {
+      "field": "k",
+      "value": 100,
+      "upper": 100,
+      "passed": true
+    },
+    {
+      "field": "p",
+      "value": 1000000007,
+      "upper": 1000000009,
+      "passed": true
+    }
+  ],
+  "19": [
+    {
+      "field": "n",
+      "value": 100,
+      "upper": 100,
+      "passed": true
+    },
+    {
+      "field": "k",
+      "value": 100,
+      "upper": 100,
+      "passed": true
+    },
+    {
+      "field": "p",
+      "value": 1000000009,
+      "upper": 1000000009,
+      "passed": true
+    }
+  ],
+  "20": [
+    {
+      "field": "n",
+      "value": 100,
+      "upper": 100,
+      "passed": true
+    },
+    {
+      "field": "k",
+      "value": 100,
+      "upper": 100,
+      "passed": true
+    },
+    {
+      "field": "p",
+      "value": 999999937,
+      "upper": 1000000009,
+      "passed": true
+    }
+  ],
+  "sample4": [
+    {
+      "field": "n",
+      "value": 59,
+      "upper": 60,
+      "passed": true
+    },
+    {
+      "field": "k",
+      "value": 59,
+      "upper": 60,
+      "passed": true
+    },
+    {
+      "field": "p",
+      "value": 1000000009,
+      "upper": 1000000009,
+      "passed": true
+    }
+  ],
+  "exceptions": {
+    "statement_samples": [
+      "sample1.in",
+      "sample2.in",
+      "sample3.in"
+    ],
+    "reason": "Original explanatory/boundary samples explicitly exempt; supplemental large sample audited.",
+    "stress": "Small independent correctness cases explicitly exempt.",
+    "structural_fields": "Graph endpoints and operation type are constrained structural/categorical fields; their construction follows connectivity and operation coverage, not independent uniform-value sampling."
+  }
+}

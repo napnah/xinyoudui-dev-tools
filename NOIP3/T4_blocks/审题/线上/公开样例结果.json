@@ -1,0 +1,27 @@
+{
+  "samples": [
+    {
+      "input": "sample1.in",
+      "calibration_point": 18,
+      "ms": 0,
+      "kb": 3404,
+      "status": "Accepted"
+    },
+    {
+      "input": "sample2.in",
+      "calibration_point": 19,
+      "ms": 0,
+      "kb": 3336,
+      "status": "Accepted"
+    },
+    {
+      "input": "sample3.in",
+      "calibration_point": 20,
+      "ms": 105,
+      "kb": 8064,
+      "status": "Accepted"
+    }
+  ],
+  "evidence": "samples-standard.txt",
+  "scope": "临时编号校验包；与正式得分分开统计"
+}
